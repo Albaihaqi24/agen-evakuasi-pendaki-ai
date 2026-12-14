@@ -1,0 +1,35 @@
+Pengujian 3
+No              : 3
+Jam             : 22:05:41
+Cuaca           : Sangat buruk
+Dari → Ke       : Puncak Arjuno (Ogal-Agil) → Basecamp Purwosari (P01 → P11)
+Mode            : Keduanya
+Jalur diblokir  : 10
+Beban rute A*   : -
+Beban rute BFS  : -
+Lebih ringan    : -
+Hasil           : Sesuai
+Catatan         : -
+Waktu proses    : 0.6 ms
+
+Jalur A*        : Tidak ada rute
+Jalur BFS       : Tidak ada rute
+
+Daftar jalur diblokir:
+- Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP
+- Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP
+- Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP
+- Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP
+- Pos Pondokan (P03) <-> Jalur Pintas Batu Besar (P04): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP
+- Jalur Pintas Batu Besar (P04) <-> Pos Kop-Kopan (P05): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP
+- Jalur Pintas Batu Besar (P04) <-> Jalur Sungai Welirang (P06): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP
+- Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP
+- Pos Pondokan (P03) <-> Pos 4 Lali Jiwo (P09): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP
+- Pos 3 Mahapena (P10) <-> Basecamp Purwosari (P11): MANUAL: jalur ditutup oleh operator simulasi SAR
+
+Pemeriksaan:
+1. Tidak melewati jalur diblokir: Sesuai (Semua segmen bebas jalur diblokir)
+2. Mencapai tujuan: Sesuai (Melaporkan tidak ada rute karena tujuan tidak dapat dicapai)
+3. A* paling ringan: Sesuai (Konsisten tidak ada rute dengan oracle)
+4. A* tidak lebih berat dari BFS: Sesuai (Keduanya melaporkan tidak ada rute)
+5. Tanpa error: Sesuai (Selesai tanpa error)

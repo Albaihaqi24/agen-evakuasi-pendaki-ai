@@ -1,13 +1,38 @@
-test_all_pairs_against_floyd_warshall (test_agent.AgentTests.test_all_pairs_against_floyd_warshall) ... ok
+Tanggal verifikasi: 2026-12-14 (Asia/Jakarta)
+
+> python -m unittest discover -s tests -v
+
+test_all_pairs_against_floyd_warshall (test_agent.AgentTests.test_all_pairs_against_floyd_warshall)
+Oracle jarak terpendek independen di seluruh 11x11 pos, 4 cuaca, & tutup manual. ... ok
+test_dataset_csv_loaded (test_agent.AgentTests.test_dataset_csv_loaded) ... ok
 test_fog_negation_stratified (test_agent.AgentTests.test_fog_negation_stratified) ... ok
-test_heuristic_scale (test_agent.AgentTests.test_heuristic_scale) ... ok
+test_haversine_heuristic_admissibility_per_edge (test_agent.AgentTests.test_haversine_heuristic_admissibility_per_edge) ... ok
 test_invalid_node (test_agent.AgentTests.test_invalid_node) ... ok
 test_isolated_start_and_identity (test_agent.AgentTests.test_isolated_start_and_identity) ... ok
+test_simpan_hasil_pengujian_sequence_and_format (test_agent.AgentTests.test_simpan_hasil_pengujian_sequence_and_format) ... ok
 test_tc01_rain_closes_steep_and_river (test_agent.AgentTests.test_tc01_rain_closes_steep_and_river) ... ok
-test_tc02_clear (test_agent.AgentTests.test_tc02_clear) ... ok
-test_tc03_extreme (test_agent.AgentTests.test_tc03_extreme) ... ok
+test_tc02_clear_arjuno_to_tretes (test_agent.AgentTests.test_tc02_clear_arjuno_to_tretes) ... ok
+test_tc03_extreme_arjuno_to_tretes (test_agent.AgentTests.test_tc03_extreme_arjuno_to_tretes) ... ok
+test_tc04_evacuation_to_purwosari (test_agent.AgentTests.test_tc04_evacuation_to_purwosari) ... ok
+test_modes_handle_ties_unique_and_zero_durations (test_evaluasi.EvaluasiTests.test_modes_handle_ties_unique_and_zero_durations) ... ok
+test_reports_save_raw_data_and_preserve_previous_runs (test_evaluasi.EvaluasiTests.test_reports_save_raw_data_and_preserve_previous_runs) ... ok
+test_rr_includes_correct_unreachable_and_identity_cases (test_evaluasi.EvaluasiTests.test_rr_includes_correct_unreachable_and_identity_cases) ... ok
+test_statistics_use_raw_samples_and_sample_sd (test_evaluasi.EvaluasiTests.test_statistics_use_raw_samples_and_sample_sd) ... ok
+test_twenty_samples_exclude_warmup_and_oracle (test_evaluasi.EvaluasiTests.test_twenty_samples_exclude_warmup_and_oracle) ... ok
+test_validation_rejects_wrong_cost_or_route (test_evaluasi.EvaluasiTests.test_validation_rejects_wrong_cost_or_route) ... ok
+test_wrong_search_result_is_reported_as_failure (test_evaluasi.EvaluasiTests.test_wrong_search_result_is_reported_as_failure) ... ok
+test_blend_hex_endpoints_and_midpoint (test_route_anim.RouteAnimTests.test_blend_hex_endpoints_and_midpoint) ... ok
+test_blend_hex_shorthand_and_invalid (test_route_anim.RouteAnimTests.test_blend_hex_shorthand_and_invalid) ... ok
+test_ease_out_cubic_bounds_and_shape (test_route_anim.RouteAnimTests.test_ease_out_cubic_bounds_and_shape) ... ok
+test_partial_segments_interpolates_by_distance (test_route_anim.RouteAnimTests.test_partial_segments_interpolates_by_distance) ... ok
+test_partial_segments_multi_edge_curved_polylines (test_route_anim.RouteAnimTests.test_partial_segments_multi_edge_curved_polylines) ... ok
+test_partial_segments_multipoint_three_point_polyline (test_route_anim.RouteAnimTests.test_partial_segments_multipoint_three_point_polyline) ... ok
+test_partial_segments_zero_and_full (test_route_anim.RouteAnimTests.test_partial_segments_zero_and_full) ... ok
+test_partial_segments_zero_length_polyline (test_route_anim.RouteAnimTests.test_partial_segments_zero_length_polyline) ... ok
+test_route_anim_has_no_tkinter_dependency (test_route_anim.RouteAnimTests.test_route_anim_has_no_tkinter_dependency) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 0.014s
+Ran 27 tests in 0.216s
 
 OK
+

@@ -1,0 +1,31 @@
+Pengujian 2
+No              : 2
+Jam             : 22:05:41
+Cuaca           : Hujan
+Dari → Ke       : Puncak Arjuno (Ogal-Agil) → Basecamp Tretes (P01 → P08)
+Mode            : Keduanya
+Jalur diblokir  : 6
+Beban rute A*   : 16.9
+Beban rute BFS  : 21.7
+Lebih ringan    : 22.2%
+Hasil           : Sesuai
+Catatan         : -
+Waktu proses    : 1.3 ms
+
+Jalur A*        : P01 → P02 → P03 → P04 → P05 → P07 → P08
+Jalur BFS       : P01 → P04 → P08
+
+Daftar jalur diblokir:
+- Pos Pondokan (P03) <-> Pos Kop-Kopan (P05): MANUAL: jalur ditutup oleh operator simulasi SAR
+- Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP
+- Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP
+- Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP
+- Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP
+- Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP
+
+Pemeriksaan:
+1. Tidak melewati jalur diblokir: Sesuai (Semua segmen bebas jalur diblokir)
+2. Mencapai tujuan: Sesuai (Rute valid dari P01 sampai P08)
+3. A* paling ringan: Sesuai (Beban A* (16.88) sama dengan oracle (16.88))
+4. A* tidak lebih berat dari BFS: Sesuai (Beban A* (16.88) <= beban BFS (21.7))
+5. Tanpa error: Sesuai (Selesai tanpa error)

@@ -1,0 +1,29 @@
+Pengujian 8
+No              : 8
+Jam             : 19:54:24
+Cuaca           : Cerah
+Dari → Ke       : Puncak Arjuno (Ogal-Agil) → Basecamp Tretes (P01 → P08)
+Mode            : Keduanya
+Jalur diblokir  : 4
+Beban rute A*   : -
+Beban rute BFS  : -
+Lebih ringan    : -
+Hasil           : Sesuai
+Catatan         : -
+Waktu proses    : 0.1 ms
+
+Jalur A*        : Tidak ada rute
+Jalur BFS       : Tidak ada rute
+
+Daftar jalur diblokir:
+- Puncak Arjuno (Ogal-Agil) (P01) <-> Jalur Pintas Batu Besar (P04): MANUAL: jalur ditutup oleh operator simulasi SAR
+- Puncak Arjuno (Ogal-Agil) (P01) <-> Lembah Kidang (P02): MANUAL: jalur ditutup oleh operator simulasi SAR
+- Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): MANUAL: jalur ditutup oleh operator simulasi SAR
+- Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): MANUAL: jalur ditutup oleh operator simulasi SAR
+
+Pemeriksaan:
+1. Tidak melewati jalur diblokir: Sesuai (Semua segmen bebas jalur diblokir)
+2. Mencapai tujuan: Sesuai (Melaporkan tidak ada rute karena tujuan tidak dapat dicapai)
+3. A* paling ringan: Sesuai (Konsisten tidak ada rute dengan oracle)
+4. A* tidak lebih berat dari BFS: Sesuai (Keduanya melaporkan tidak ada rute)
+5. Tanpa error: Sesuai (Selesai tanpa error)

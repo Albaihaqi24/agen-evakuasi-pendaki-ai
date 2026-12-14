@@ -1,0 +1,22 @@
+id_jalur,pos_asal,pos_tujuan,jarak_km,beban_medan,fakta_medan,keterangan
+J01,P01,P04,4.8,6.2,,Jalur pintas punggungan batu besar (medan berbatu berat)
+J02,P04,P08,3.5,5.5,,Turunan langsung Batu Besar ke Basecamp Tretes (medan berat)
+J03,P01,P02,1.5,0.5,,Jalur aman Puncak Ogal-Agil menuju Lembah Kidang
+J04,P02,P03,2.4,0.5,,Jalur sabana aman Lembah Kidang ke Pos Pondokan
+J05,P03,P05,2.0,0.5,,Jalur reguler Pos Pondokan ke Pos Kop-Kopan
+J06,P05,P07,2.6,0.6,,Jalur utama Pos Kop-Kopan ke Pos Pet Bocor
+J07,P07,P08,1.4,0.3,,Jalur landai Pos Pet Bocor ke Basecamp Tretes
+J08,P01,P03,1.8,0.4,medan_curam,Turunan langsung puncak yang terjal menuju Pos Pondokan
+J09,P05,P06,1.6,0.2,jalur_sungai,Jalur pintas menyusuri aliran Sungai Welirang
+J10,P06,P07,0.9,0.1,jalur_sungai,Segmen aliran sungai menuju Pos Pet Bocor
+J11,P06,P08,2.2,0.3,jalur_sungai,Alur sungai langsung menuju kawasan Basecamp Tretes
+J12,P03,P04,2.8,1.0,tepi_jurang,Lintasan punggungan sempit berjurang ke Batu Besar
+J13,P04,P05,1.1,0.4,tepi_jurang,Akses tebing penghubung Batu Besar dan Kop-Kopan
+J14,P04,P06,0.9,0.5,tepi_jurang,Turunan tepi jurang dari Batu Besar ke Sungai Welirang
+J15,P01,P09,3.2,1.0,medan_curam,Turunan curam langsung dari puncak ke Hutan Lali Jiwo
+J16,P02,P09,3.1,0.9,,Jalur hutan aman Lembah Kidang menuju Pos 4 Lali Jiwo
+J17,P03,P09,1.9,0.4,tepi_jurang,Jalur punggungan sempit Pondokan ke Pos 4 Lali Jiwo
+J18,P09,P10,3.3,0.8,,Jalur hutan Pos 4 Lali Jiwo menuju Pos 3 Mahapena
+J19,P10,P11,4.5,1.0,,Jalur reguler Pos 3 Mahapena menuju Basecamp Purwosari
+J20,P05,P10,5.0,2.5,,Jalur lintas lereng penghubung Kop-Kopan dan Mahapena
+

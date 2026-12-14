@@ -1,0 +1,26 @@
+Pengujian 5
+No              : 5
+Jam             : 19:54:24
+Cuaca           : Cerah
+Dari → Ke       : Puncak Arjuno (Ogal-Agil) → Basecamp Tretes (P01 → P08)
+Mode            : Keduanya
+Jalur diblokir  : 0
+Beban rute A*   : 11.4
+Beban rute BFS  : 21.7
+Lebih ringan    : 47.4%
+Hasil           : Sesuai
+Catatan         : -
+Waktu proses    : 0.3 ms
+
+Jalur A*        : P01 → P03 → P05 → P06 → P07 → P08
+Jalur BFS       : P01 → P04 → P08
+
+Daftar jalur diblokir:
+- Tidak ada jalur yang diblokir.
+
+Pemeriksaan:
+1. Tidak melewati jalur diblokir: Sesuai (Semua segmen bebas jalur diblokir)
+2. Mencapai tujuan: Sesuai (Rute valid dari P01 sampai P08)
+3. A* paling ringan: Sesuai (Beban A* (11.41) sama dengan oracle (11.41))
+4. A* tidak lebih berat dari BFS: Sesuai (Beban A* (11.41) <= beban BFS (21.7))
+5. Tanpa error: Sesuai (Selesai tanpa error)

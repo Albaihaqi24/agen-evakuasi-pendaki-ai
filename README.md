@@ -1,144 +1,117 @@
-# Agen Cerdas Evakuasi Pendaki Gunung Saat Cuaca Ekstrem
+# Mountain SAR Evacuation AI — Studi Kasus Gunung Arjuno (Jawa Timur)
 
-Mini Project Artificial Intelligence • Python • Forward Chaining + A* Search
+Mini Project Artificial Intelligence • Python • Forward Chaining (R1–R5) + A* Search (Haversine) vs BFS • POV Google Maps (`tkintermapview`)
 
-Implementasi berdasarkan PPT dan PDF tugas yang dilampirkan. Seluruh pos, jarak,
-cuaca, dan bobot adalah data sintetis untuk simulasi akademik, bukan data lapangan.
-Program berjalan tanpa API key, database, atau layanan berbayar. Dashboard
-Streamlit memerlukan instalasi dependensi dan koneksi internet untuk deployment.
+Aplikasi agen cerdas evakuasi pendaki yang diimplementasikan pada studi kasus nyata **Gunung Arjuno (3.339 mdpl, Jawa Timur)** menggunakan dataset eksternal berformat `.csv` (koordinat GPS & elevasi 11 pos pendakian + 20 segmen jalur evakuasi) dan visualisasi interaktif **Google Maps (Hybrid / Satellite / Terrain / Standar)** secara langsung tanpa memerlukan API Key.
 
 ## Mulai di Windows / VS Code
 
-1. Instal Python **3.10 atau lebih baru** dan aktifkan opsi **Add Python to PATH** serta **Tcl/Tk and IDLE** pada installer. Tcl/Tk hanya diperlukan untuk aplikasi desktop.
-2. Ekstrak ZIP terlebih dahulu. Buka folder `mountain-sar-evacuation-ai` melalui **File → Open Folder** di VS Code.
-3. Pilih **Terminal → New Terminal**. Jalankan:
+1. Instal Python **3.10 atau lebih baru** (dengan opsi **Add Python to PATH** dan **Tcl/Tk** aktif).
+2. Buka folder `mountain-sar-evacuation-ai` di VS Code lalu instal dependensi:
+
+```powershell
+pip install -r requirements.txt
+```
+
+3. Jalankan dashboard interaktif Google Maps POV:
 
 ```powershell
 python main.py
 ```
 
-Jika `python` tidak dikenali, coba `py -3 main.py`. Bisa juga klik dua kali
-`JALANKAN_WINDOWS.bat`.
+Atau klik dua kali `JALANKAN_WINDOWS.bat`.
 
-## Dashboard web lokal
+## Cara Menggunakan Dashboard (POV Google Maps)
 
-Pasang dependensi dan jalankan dari root proyek:
+- **Cuaca**: Pilih `cerah`, `hujan`, `kabut`, atau `ekstrem` (default: `ekstrem`).
+- **Pos Awal & Tujuan**: Default `P01 - Puncak Arjuno (Ogal-Agil)` menuju `P08 - Basecamp Tretes` (juga tersedia jalur selatan menuju `P11 - Basecamp Purwosari`).
+- **Mode Rute**:
+  - `Bandingkan (A* vs BFS)` (default): Menampilkan rute **A*** (hijau) dan **BFS** (oranye/amber) sekaligus di atas peta satelit.
+  - `A*`: Hanya rute optimal berbobot A*.
+  - `BFS`: Hanya rute jumlah langkah minimum BFS.
+- **POV Peta**: Ganti tampilan peta secara langsung antara **Google Hybrid (Satelit + Label)**, **Google Satellite**, **Google Terrain (Topografi)**, **Google Maps**, dan **OpenStreetMap** tanpa API Key.
+- **Interaksi Langsung di Peta**:
+  - Klik **garis jalur** pada peta (atau gunakan kontrol pada tab **Forward Chaining**) untuk menutup/membuka jalur secara manual.
+  - Klik **pin pos** untuk melihat detail GPS, elevasi (mdpl), dan tipe pos.
+  - Scroll mouse untuk zoom, drag untuk menggeser peta, atau klik **Fokus Arjuno** untuk kembali ke pusat Gunung Arjuno.
+- **Panel Analisis (3 Tab)**:
+  - **Jalur**: Status setiap segmen hasil inferensi Forward Chaining R1–R5 (`Aman`, `Aman, waspada`, atau alasan penutupan) serta biaya; klik ganda untuk menutup/membuka jalur manual.
+  - **Detail A***: Tabel `g(n)`, `h(n)` (Haversine km), dan `f(n) = g(n) + h(n)` selama ekspansi simpul A*.
+  - **Pengujian**: Tabel pencatat pengujian manual berdasarkan input yang dipilih (cuaca, pos awal/tujuan, mode, jalur diblokir manual) yang menampilkan beban rute, persentase lebih ringan, status `Sesuai`/`Tidak sesuai`, dan waktu proses setelah menekan tombol **Jalankan** di bar atas, sekaligus menyimpan file ke folder `pengujian/`.
+- **Ekspor JSON**: Menyimpan hasil simulasi lengkap beserta jejak penalaran ke file `.json`.
 
-```powershell
-python -m pip install -r requirements.txt
-python -m streamlit run web_app.py
-```
-
-Jika `python` tidak dikenali, gunakan `py -3` sebagai penggantinya. Anda juga
-bisa klik dua kali `JALANKAN_WEB_WINDOWS.bat`; file tersebut mengubah working
-directory ke folder tempat file BAT berada sebelum menjalankan Streamlit.
-Streamlit akan mencetak alamat lokal, biasanya `http://localhost:8501`.
-
-Dashboard web menggunakan modul simulasi yang sama dengan desktop dan
-menyediakan pemilihan cuaca/pos, penutupan jalur manual, graf berwarna,
-perbandingan A*/BFS, jejak aturan, dan unduhan JSON. Pada skenario ekstrem
-default S ke G, A* menghasilkan cost 12 dan BFS cost 16.
-
-### Berbagi dashboard melalui tautan publik
-
-Untuk hosting gratis, gunakan Streamlit Community Cloud. Siapkan repository
-GitHub berisi proyek ini, lalu pada Streamlit Community Cloud pilih **Create
-app**, hubungkan GitHub, pilih repository/branch, dan isi **Main file path**
-dengan `web_app.py`. Deployment menghasilkan tautan publik HTTPS setelah
-berhasil selesai. Tidak diperlukan kartu pembayaran untuk penggunaan free
-tier, tetapi akun GitHub dan Streamlit diperlukan. Tautan publik tersebut
-berjalan di hosting, sehingga tidak bergantung pada laptop menyala. Tautan
-belum ada sampai aplikasi benar-benar dideploy; jangan membagikan alamat
-localhost karena hanya dapat diakses dari komputer sendiri.
-
-Pada Linux dengan modul Tkinter terpisah, pasang paket Tkinter distribusi Anda,
-atau gunakan mode CLI tanpa GUI. Pada macOS gunakan Python yang menyertakan Tk.
-
-## Cara menggunakan dashboard
-
-- Pilih cuaca `cerah`, `hujan`, `kabut`, atau `ekstrem`.
-- Pilih pos awal dan tujuan. Default S (Puncak Bayangan) menuju G (Basecamp Utama).
-- Hasil langsung diperbarui. Pilih A* atau BFS untuk mengganti rute pada peta.
-- Garis hijau menunjukkan rute pilihan, merah putus menunjukkan jalur ditutup.
-- Klik garis atau angka bobot untuk menutup/membuka manual sisi tersebut.
-  Membuka manual tidak menimpa penutupan yang disimpulkan dari cuaca.
-- Panel kanan menampilkan alasan penutupan, rincian cost, dan tabel ekspansi A*.
-- **Ekspor JSON** menyimpan input dan hasil lengkap. **Reset** mengembalikan skenario awal.
-- Jika semua akses terputus, aplikasi menampilkan **TIDAK ADA RUTE TERSEDIA**.
-
-## Mode terminal
+## Mode Terminal (CLI) & Pengujian
 
 ```powershell
 python main.py --cli
 python main.py --cli --scenario cerah
-python main.py --cli --scenario ekstrem --start S --goal G --output hasil.json
+python main.py --cli --scenario ekstrem --start P01 --goal P08 --output hasil_tretes.json
+python main.py --cli --scenario ekstrem --start P01 --goal P11 --output hasil_purwosari.json
 python -m unittest discover -s tests -v
 ```
 
-## Hasil utama sesuai PPT
+## Evaluasi sesuai catatan kuliah
 
-| Skenario | Penutupan otomatis | Rute A* | Cost A* | Rute BFS | Cost BFS |
-|---|---|---|---:|---|---:|
-| Cerah | Tidak ada | S–C–D–G | 3 | S–A–B–G | 13 |
-| Hujan | S–C, C–D | S–E–F–H–G | 8 | S–A–B–G | 13 |
-| Kabut | C–F | S–C–D–G | 6 | S–A–B–G | 16 |
-| Ekstrem | S–C, C–D, C–F | S–E–F–H–G | **12** | S–A–B–G | **16** |
+```powershell
+python main.py --evaluasi
+```
 
-Pada kondisi ekstrem A* memerlukan 4 langkah dan BFS 3 langkah. Cost A* lebih
-rendah 25%. BFS mengutamakan jumlah sisi, sehingga tidak menjamin cost minimum.
-Urutan tetangga mengikuti urutan sisi pada `knowledge_base.py`; jika beberapa
-rute BFS memiliki jumlah langkah sama, urutan ini menentukan rute yang dipilih.
+Jika Python belum ada di PATH, gunakan `.\.venv\Scripts\python.exe main.py --evaluasi`.
+Laporan teks dan data JSON disimpan dalam folder baru `pengujian/evaluasi_<waktu>/`.
 
-## Struktur
+- Evaluasi internal: 20 pengulangan A* dan 20 pengulangan BFS, input tetap ekstrem/P01/P08 tanpa penutupan manual. Lima pemanasan per algoritma tidak masuk statistik. Gunakan `--scenario`, `--start`, dan `--goal` untuk mengganti konfigurasi waktu.
+- Waktu diukur terpisah dengan `perf_counter_ns`, pada graf yang sama dan urutan algoritma bergantian. Pengukuran meliputi fungsi pencarian beserta trace dan rekonstruksi rute; dataset, Forward Chaining, oracle, validasi, GUI, dan penyimpanan di luar timer.
+- Statistik: mean, median, modus dengan pembulatan 0,001 ms, standar deviasi sampel, rentang, dan SD/mean. Semua modus yang memiliki frekuensi tertinggi dilaporkan; jika semua nilai pembulatan unik, dilaporkan tidak ada modus berulang. Mean, median dan SD memakai durasi asli.
+- Kebenaran: 20 variasi kasus (4 cuaca x 5 kasus), termasuk rute normal, penutupan manual, pos terisolasi, dan awal sama dengan tujuan. RR sistem adalah jumlah kasus sesuai dibagi 20; kasus terisolasi benar jika sistem melaporkan tidak ada rute.
+- A* dibandingkan dengan biaya minimum Dijkstra; BFS dibandingkan dengan jumlah langkah minimum Dijkstra pada graf berbobot satu. Rute juga diperiksa terhadap graf yang aman. Laporan memisahkan optimalitas biaya A* pada kasus terjangkau dari RR keseluruhan.
+- Acuan catatan: halaman 3-5 untuk statistik dan pengulangan input tetap, halaman 5-7 serta 13 untuk RR dan pemilihan evaluasi proyek rute. Haversine adalah heuristic A*; penghematan biaya adalah perbandingan biaya evakuasi. Evaluasi ini tidak memerlukan similarity score tambahan.
+
+Objektif project adalah **minimum bobot evakuasi** (jarak + beban medan + penalti kabut). Kesimpulan waktu dibatasi perangkat dan sesi pengukuran; laporan tidak mengasumsikan stabilitas sebelum melihat variasinya. Setiap eksekusi menyimpan hasil baru dan mengembalikan kode keluar 1 jika ada pemeriksaan kebenaran yang tidak sesuai.
+
+## Ringkasan Hasil Simulasi (`P01` Puncak Arjuno → `P08` Basecamp Tretes)
+
+| Skenario | Jalur Ditutup (R1–R4) | Rute A* (Optimal) | Cost A* | Rute BFS (Langkah Min) | Cost BFS | Hemat A* |
+|---|---|---|---:|---|---:|---:|
+| Cerah | 0 jalur | `P01 → P03 → P05 → P06 → P07 → P08` (5 langkah) | **11.41** | `P01 → P04 → P08` (2 langkah) | 21.70 | **47.4%** |
+| Hujan | 5 jalur (R1 & R2) | `P01 → P02 → P03 → P05 → P07 → P08` (5 langkah) | **14.33** | `P01 → P04 → P08` (2 langkah) | 21.70 | **34.0%** |
+| Kabut | 4 jalur (R3) | `P01 → P03 → P05 → P06 → P08` (4 langkah) | **15.55** | `P01 → P04 → P08` (2 langkah) | 23.70 | **34.4%** |
+| Ekstrem | 9 jalur (R1, R2, R3) | `P01 → P02 → P03 → P05 → P07 → P08` (5 langkah) | **19.33** | `P01 → P04 → P08` (2 langkah) | 23.70 | **18.4%** |
+
+Pada kondisi **ekstrem**, BFS memilih jalur pintas berbatu berat `P01 → P04 (Jalur Pintas Batu Besar) → P08` hanya karena jumlah segmennya paling sedikit (2 langkah), namun total bebannya mencapai `23.7`. Sebaliknya, A* memilih jalur aman `P01 → P02 → P03 → P05 → P07 → P08` (5 langkah) dengan total beban `19.33` (**hemat 18.4%**).
+
+> Sumber koordinat dan geometri jalur (dicek `2026-12-04`): OpenStreetMap (`openstreetmap.org` `relation/17256644` dan node pos jalur Tretes–Arjuno), GunungBagging (`gunungbagging.com/arjuno/`), serta `data/geometri_jalur.geojson` (`osm_gpx` untuk segmen `J03`–`J07` dan `lurus` untuk segmen lainnya). Hasil pengujian tersimpan otomatis di folder `pengujian/` (`pengujian N.txt`) dan tampil di tabel tab **Pengujian** di dashboard GUI.
+
+## Struktur Proyek
 
 ```text
 mountain-sar-evacuation-ai/
   main.py
-  web_app.py                 dashboard Streamlit untuk browser
   JALANKAN_WINDOWS.bat
-  JALANKAN_WEB_WINDOWS.bat
   requirements.txt
   README.md
   PENJELASAN_PROYEK.md
   HASIL_PENGUJIAN.txt
-  examples/                   hasil JSON empat skenario
+  data/
+    dataset_pos_arjuno.csv     11 pos Gunung Arjuno (koordinat, elevasi, sumber, status verifikasi)
+    dataset_jalur_arjuno.csv   20 segmen jalur dua arah (jarak km, medan, bahaya, tipe geometri)
+    geometri_jalur.geojson     poliline segmen jalur (osm_gpx & lurus) untuk overlay peta
+  examples/                    hasil JSON empat skenario cuaca Gunung Arjuno
+  pengujian/                   file teks hasil tiap pengujian manual GUI (`pengujian N.txt`)
   src/
-    knowledge_base.py         pos, sisi, fakta medan, heuristic
-    reasoning_engine.py       aturan R1–R5 dan pembentukan graf aman
-    search_agent.py           A* dan BFS
-    simulation.py             integrasi reasoning dan search
-    visualizer.py             dashboard Tkinter
-  tests/test_agent.py          pengujian algoritma dan integrasi
-  tests/test_web_app.py        smoke test dashboard Streamlit
+    knowledge_base.py          loader CSV & GeoJSON + heuristic Haversine (km)
+    reasoning_engine.py        Forward Chaining R1–R5 (stratified negation)
+    search_agent.py            A* Search (reopen + stale-entry) & BFS
+    simulation.py              integrasi reasoning dan search
+    pengujian.py               evaluasi kasus pengujian manual (5 syarat minimal + simpan ke pengujian/)
+    route_anim.py              helper animasi poliline & easing rute
+    visualizer.py              dashboard Tkinter + POV Google Maps + tab Pengujian
+  tests/
+    test_agent.py              pengujian dataset, aturan FC, A* vs BFS, & oracle Floyd-Warshall
+    test_route_anim.py         pengujian helper animasi poliline multi-titik
 ```
 
-## Bobot dan heuristic
+## Bobot & Heuristic Haversine
 
-`cost(sisi) = jarak + beban_medan + penalti_kabut`.
-Satuan akhirnya adalah indeks beban simulasi, bukan menit atau kilometer murni.
-Kabut menambah 1 per sisi terbuka. Bahaya menutup sisi sepenuhnya.
-
-`h(n) = jarak Euclidean koordinat skematik(n, tujuan) / 1000`.
-Skala dipilih agar setiap bobot sisi setidaknya sebesar jarak skematik sisi / 1000.
-Dengan ketaksamaan segitiga, h konsisten dan admissible untuk seluruh tujuan.
-Menutup sisi atau menambah penalti tidak merusak sifat tersebut. Heuristic ini
-konservatif, sehingga A* belum tentu mengekspansi lebih sedikit node dibanding BFS.
-Optimalitas yang diuji adalah total cost, bukan jumlah ekspansi.
-
-## Penyesuaian data
-
-Edit `NODES` dan `EDGES` di `src/knowledge_base.py`. Data graf dua arah.
-`Edge(u,v,jarak,beban_medan,fakta)` menyimpan fakta lokal per segmen.
-Cuaca preset diterapkan ke seluruh segmen pada setiap analisis ulang.
-Jika koordinat/bobot diubah, pertahankan syarat skala heuristic atau gunakan
-h=0 sebagai baseline Dijkstra. Jalankan pengujian kembali setelah perubahan.
-
-## Batas implementasi
-
-Sensor GPS/cuaca pada PEAS dimodelkan sebagai input simulasi manual. Program
-belum terhubung ke GPS, sensor fisik, peta nyata, maupun cuaca langsung. Angin
-kencang disebut sebagai konteks pada PPT, tetapi tidak memiliki aturan R1–R5,
-sehingga tidak ditambahkan sebagai aturan baru. Status terbuka berarti tidak
-terblokir oleh aturan yang dimodelkan, bukan jaminan keselamatan lapangan.
-
-Jika GUI gagal karena display/Tkinter tidak tersedia, gunakan `--cli`.
+- **Bobot Segmen**: `cost(u, v) = jarak_km + beban_medan + penalti_kabut` (kabut menambah `+1` pada setiap jalur terbuka via aturan `R5`; jalur berbahaya ditutup penuh via `R1–R4`).
+- **Heuristic A***: `h(n) = Haversine(lat_n, lon_n, lat_goal, lon_goal)` dalam satuan kilometer.
+- Seluruh 20 segmen pada `data/dataset_jalur_arjuno.csv` memenuhi syarat fisik `jarak_km >= Haversine(u, v)` karena jalur gunung berbelok-belok lebih panjang dari jarak garis lurus. Dengan ketaksamaan segitiga pada permukaan bola, `h(n)` **terbukti admissible dan konsisten** untuk seluruh 11×11 pasangan pos dan semua skenario cuaca.

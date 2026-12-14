@@ -1,93 +1,56 @@
-# Penjelasan untuk laporan dan presentasi
+# Penjelasan Proyek untuk Laporan dan Presentasi — Studi Kasus Gunung Arjuno
 
 ## 1. Permasalahan
 
-Jalur dengan jumlah pos paling sedikit bisa melewati medan berat atau bahaya.
-Agen harus memutuskan jalur mana yang boleh dilewati terlebih dahulu, kemudian
-memilih rute dengan akumulasi indeks beban terkecil.
+Pada operasi evakuasi pendaki di **Gunung Arjuno (3.339 mdpl, Jawa Timur)**, jalur pintas dengan jumlah pos paling sedikit (misalnya melalui *Jalur Pintas Batu Besar*) sering kali memiliki beban medan berbatu yang sangat berat, sementara jalur cepat lainnya melintasi medan curam, aliran *Sungai Welirang*, atau punggungan tepi jurang yang sangat berbahaya saat hujan lebat dan kabut tebal.
+
+Agen cerdas SAR harus:
+1. Menyaring kelayakan seluruh jalur secara logis menggunakan **Forward Chaining (R1–R5)** berdasarkan fakta medan dan cuaca.
+2. Mencari rute evakuasi aman dengan akumulasi beban terendah menggunakan **A* Search** berbantu heuristic geografis **Haversine (km)**, lalu membandingkannya dengan **Breadth-First Search (BFS)** di atas peta satelit **Google Maps POV**.
 
 ## 2. PEAS
 
-| Komponen | Implementasi |
+| Komponen | Implementasi pada Gunung Arjuno |
 |---|---|
-| Performance | Tidak melintasi sisi yang ditutup; mencapai tujuan; meminimalkan cost |
-| Environment | Graf 9 pos dan 11 jalur dua arah dengan fakta medan serta cuaca |
-| Actuators | Rekomendasi urutan pos dan visualisasi penutupan jalur |
-| Sensors | Pilihan cuaca, pos awal/tujuan, fakta medan dalam knowledge base |
+| **Performance** | Tidak melintasi jalur tertutup (R1–R4/manual); mencapai basecamp tujuan; meminimalkan akumulasi cost evakuasi |
+| **Environment** | Graf 11 pos GPS asli Gunung Arjuno (`dataset_pos_arjuno.csv`) dan 20 jalur dua arah (`dataset_jalur_arjuno.csv`) dengan elevasi, jarak km, beban medan, fakta bahaya, dan kondisi cuaca |
+| **Actuators** | Visualisasi overlay rute A* & BFS serta penutupan jalur di atas Google Maps (Hybrid/Satellite/Terrain), laporan teks, dan ekspor JSON |
+| **Sensors** | Input dataset CSV (GPS & medan), pemilihan skenario cuaca, pos awal/tujuan, serta penutupan jalur manual oleh operator SAR |
 
-Ini adalah problem solving agent berbasis model. Pembaruan input memicu
-inferensi dan perencanaan ulang. Model lingkungan disederhanakan menjadi graf
-statis pada satu siklus pencarian, dengan cuaca yang bisa diubah antar siklus.
+## 3. Dataset Eksternal CSV
 
-## 3. Formulasi masalah
+1. `data/dataset_pos_arjuno.csv`: memuat 11 pos Gunung Arjuno lengkap dengan `id_pos`, `nama_pos`, `latitude`, `longitude`, `elevasi_mdpl`, dan `tipe_pos` (`puncak`, `pos_transit`, `basecamp`), meliputi koridor **Tretes (`P08`)** dan **Purwosari (`P11`)**.
+2. `data/dataset_jalur_arjuno.csv`: memuat 20 segmen jalur dua arah (`id_jalur`, `pos_asal`, `pos_tujuan`, `jarak_km`, `beban_medan`, `fakta_medan`, `keterangan`) yang dibaca secara dinamis menggunakan `pandas`.
 
-- **State:** ID pos saat ini.
-- **Initial state:** S, atau pos pilihan pengguna.
-- **Actions:** bergerak melalui sisi terbuka ke pos tetangga.
-- **Transition:** pindah dari u ke v pada graf dua arah.
-- **Goal test:** ID pos sama dengan tujuan, default G.
-- **Path cost:** jumlah jarak + beban medan + penalti kabut seluruh sisi rute.
+## 4. Forward Chaining (R1–R5)
 
-## 4. Forward Chaining
+Mesin inferensi menerapkan aturan positif hingga mencapai *fixed point*, kemudian mengevaluasi negasi terstratifikasi pada aturan `R5`:
 
-Fakta awal berasal dari medan per sisi dan cuaca skenario. Mesin menerapkan
-aturan yang premisnya terpenuhi, memasukkan kesimpulan baru, lalu mengulang
-sampai tidak ada fakta baru. Setiap penerapan aturan dicatat agar bisa dijelaskan.
+| Aturan | Premis | Kesimpulan | Contoh Segmen di Gunung Arjuno |
+|---|---|---|---|
+| **R1** | `hujan_lebat AND medan_curam` | `risiko_longsor` | `P01 ↔ P03` (Puncak–Pondokan), `P01 ↔ P09` (Puncak–Lali Jiwo) |
+| **R2** | `hujan_lebat AND jalur_sungai` | `risiko_banjir_bandang` | `P05 ↔ P06`, `P06 ↔ P07`, `P06 ↔ P08` (Jalur Sungai Welirang) |
+| **R3** | `kabut_tebal AND tepi_jurang` | `risiko_tersesat_jatuh` | `P03 ↔ P04`, `P04 ↔ P05`, `P04 ↔ P06`, `P03 ↔ P09` |
+| **R4** | `risiko_longsor` / `risiko_banjir_bandang` / `risiko_tersesat_jatuh` | `JALUR_DITUTUP` | Seluruh segmen berisiko dihilangkan dari graf pencarian |
+| **R5** | `kabut_tebal AND NOT JALUR_DITUTUP` | `PENALTI_KECEPATAN (+1)` | Seluruh segmen aman yang tetap terbuka saat kabut |
 
-| Aturan | Premis | Kesimpulan |
-|---|---|---|
-| R1 | hujan_lebat AND medan_curam | risiko_longsor |
-| R2 | hujan_lebat AND jalur_sungai | risiko_banjir_bandang |
-| R3 | kabut_tebal AND tepi_jurang | risiko_tersesat_jatuh |
-| R4 | salah satu risiko di atas | JALUR_DITUTUP |
-| R5 | kabut_tebal AND NOT JALUR_DITUTUP | penalti cost +1 |
+## 5. A* Search dengan Heuristic Haversine vs BFS
 
-R4 direpresentasikan sebagai tiga aturan positif yang menuju kesimpulan sama.
-R5 memakai negasi dan baru dijalankan sesudah seluruh inferensi bahaya selesai.
-Hal ini mencegah penambahan penalti pada sisi yang seharusnya ditutup.
-Setiap sisi tertutup dihilangkan dari graf pencarian dalam kedua arah.
+- **A* Search** menggunakan priority queue dengan fungsi evaluasi $f(n) = g(n) + h(n)$, di mana $g(n)$ adalah akumulasi cost aktual (`jarak_km + beban_medan + penalti_kabut`) dan $h(n)$ adalah jarak garis lurus permukaan bumi (**Haversine** dalam km) menuju koordinat GPS tujuan.
+- Karena setiap jalur pendakian memiliki `jarak_km >= Haversine(u, v)`, heuristic $h(n)$ memenuhi sifat **admissible** dan **konsisten**, sehingga A* menjamin solusi optimal (diverifikasi terhadap oracle independen Floyd–Warshall pada seluruh 11×11 pasangan pos).
+- **BFS** menggunakan antrean FIFO dan hanya meminimalkan jumlah segmen (langkah) tanpa mempertimbangkan jarak maupun beban medan.
 
-Contoh S–C saat ekstrem: fakta hujan_lebat + medan_curam memicu R1, lalu
-risiko_longsor memicu R4. A* dan BFS sama-sama tidak mendapat akses ke sisi ini.
-Pada S–E yang landai, kabut hanya memicu R5: bobot dasar 2 menjadi 3.
+### Perbandingan pada Skenario Ekstrem (`P01` Puncak Arjuno → `P08` Basecamp Tretes)
+- **Jalur Ditutup Otomatis**: 9 dari 20 jalur ditutup oleh aturan R1–R4.
+- **BFS**: memilih `P01 → P04 (Jalur Pintas Batu Besar) → P08` (2 langkah), total cost = **23.7**.
+- **A***: memilih `P01 → P02 (Lembah Kidang) → P03 (Pos Pondokan) → P05 (Pos Kop-Kopan) → P07 (Pos Pet Bocor) → P08 (Basecamp Tretes)` (5 langkah), total cost = **19.33**.
+- **Keunggulan A***: menghemat **4.37 indeks beban (18.4%)** dibandingkan BFS pada kondisi cuaca ekstrem.
 
-## 5. A* Search
+## 6. Rencana Demonstrasi Singkat
 
-A* memakai priority queue dengan f(n)=g(n)+h(n). g adalah akumulasi cost aktual,
-h adalah estimasi cost tersisa. Setiap penemuan cost yang lebih rendah memperbarui
-parent dan memasukkan kandidat baru. Kandidat lama dengan cost usang dilewati.
-Rute dibentuk dengan menelusuri parent dari tujuan ke awal.
-
-Heuristic menggunakan jarak koordinat skematik yang diskalakan /1000.
-Semua sisi memenuhi w(u,v) >= d(u,v)/1000. Karena ketaksamaan segitiga,
-h(u) <= w(u,v)+h(v) dan h(goal)=0. Maka heuristic konsisten, dan juga admissible.
-Pengujian membandingkan hasil A* dengan Floyd–Warshall sebagai oracle independen.
-
-## 6. Perbandingan BFS
-
-BFS menggunakan FIFO queue. Pos yang lebih dekat dalam jumlah sisi dikunjungi
-lebih dahulu. BFS tidak menggunakan bobot untuk menentukan urutan eksplorasi.
-Cost baru dihitung untuk rute hasilnya. Perbandingan kedua algoritma memakai
-graf aman yang sama, sehingga perbedaan berasal dari strategi pencarian.
-
-Ekstrem: BFS mengambil S–A–B–G dengan bobot 5+6+5=16.
-A* mengambil S–E–F–H–G dengan bobot 3+3+3+3=12.
-A* menghemat 4 indeks beban (25%), meskipun melewati satu sisi tambahan.
-
-## 7. Rencana demonstrasi singkat
-
-1. Buka dashboard pada skenario ekstrem. Tunjukkan tiga sisi merah dan alasan R1–R4.
-2. Tunjukkan hasil A* 12 dan BFS 16, lalu ganti tampilan rute untuk membandingkan.
-3. Pilih cerah. Jalur S–C–D–G terbuka dan A* memperoleh cost 3.
-4. Pilih kabut. Jelaskan penutupan C–F dan penalti +1 pada sisi yang terbuka.
-5. Kembali ke ekstrem. Klik S–A, S–E, dan S–C untuk menutup manual semua akses S.
-   Tunjukkan bahwa agen melaporkan tidak ada rute, bukan memaksakan jalur bahaya.
-6. Reset dan ekspor hasil JSON untuk dokumentasi.
-
-## 8. Kesimpulan dan batasan
-
-Rule-Based Reasoning menentukan kelayakan jalur menurut aturan yang tersedia,
-dan A* mengoptimalkan cost pada graf hasil penyaringan. Dataset dirancang untuk
-mereproduksi contoh angka pada PPT, sehingga hasil ini bukan validasi operasional
-SAR. Pengembangan berikutnya dapat memakai data jalur terverifikasi, cuaca lokal
-per segmen, dan aturan tambahan yang ditentukan bersama ahli terkait.
+1. Jalankan `python main.py` untuk membuka dashboard **Google Hybrid** Gunung Arjuno pada skenario **Ekstrem** dalam mode **Keduanya (A* vs BFS)**.
+2. Tunjukkan 9 garis merah putus-putus (jalur ditutup oleh Forward Chaining) serta perbandingan visual poliline **hijau (A*, cost 19.33)** vs **oranye (BFS, cost 23.7)**.
+3. Ganti gaya peta ke **Satelit** dan **Terrain** untuk melihat kontur asli Gunung Arjuno.
+4. Ganti cuaca ke **Cerah** (jalur curam & Sungai Welirang terbuka, A* turun menjadi cost **11.41** vs BFS **21.7**), lalu coba tujuan **P11 BC Purwosari**.
+5. Klik garis jalur `P05 – P07` langsung di peta untuk menutupnya secara manual dan lihat agen melakukan perencanaan ulang (*re-planning*) seketika.
+6. Buka tab **Jalur**, **Detail A***, dan **Pengujian** (atur input cuaca/pos/jalur diblokir manual lalu klik tombol **Jalankan** di bar atas untuk menampilkan hasil di tabel GUI sekaligus menyimpannya ke folder `pengujian/`), lalu klik **Ekspor** untuk menyimpan JSON.

@@ -1,0 +1,12 @@
+id_pos,nama_pos,latitude,longitude,elevasi_mdpl,tipe_pos,sumber_koordinat,status_verifikasi
+P01,Puncak Arjuno (Ogal-Agil),-7.765419,112.591016,3339,puncak,https://www.openstreetmap.org/node/12071219872 ; https://www.gunungbagging.com/arjuno/,terverifikasi
+P02,Lembah Kidang,-7.751115,112.596486,2850,pos_transit,https://www.openstreetmap.org/node/11332973648,terverifikasi
+P03,Pos Pondokan,-7.743483,112.594496,2420,pos_transit,https://www.openstreetmap.org/node/12073454187,terverifikasi
+P04,Jalur Pintas Batu Besar,-7.7160,112.6220,2100,pos_transit,dataset_awal (tidak ditemukan di GPX/OSM/Google Maps),belum_terverifikasi
+P05,Pos Kop-Kopan,-7.722389,112.616570,1750,pos_transit,https://www.openstreetmap.org/node/11333639539,terverifikasi
+P06,Jalur Sungai Welirang,-7.7110,112.6250,1520,pos_transit,dataset_awal (tidak ditemukan di GPX/OSM/Google Maps),belum_terverifikasi
+P07,Pos Pet Bocor,-7.702750,112.627017,1180,pos_transit,https://www.openstreetmap.org/node/11333639541,terverifikasi
+P08,Basecamp Tretes,-7.698023,112.631879,860,basecamp,https://www.openstreetmap.org/node/3004851441,terverifikasi
+P09,Pos 4 Lali Jiwo,-7.7435,112.6065,2500,pos_transit,dataset_awal (Google hanya memberi area Alas Lali Jiwo; belum ada pin Pos 4),belum_terverifikasi
+P10,Pos 3 Mahapena,-7.781578,112.611189,1720,pos_transit,https://www.openstreetmap.org/node/11333639546,terverifikasi
+P11,Basecamp Purwosari,-7.7740,112.6600,720,basecamp,"dataset_awal (pin -7.7806,112.6578 adalah Pos Tambaksari; Basecamp Purwosari terpisah belum terverifikasi)",belum_terverifikasi

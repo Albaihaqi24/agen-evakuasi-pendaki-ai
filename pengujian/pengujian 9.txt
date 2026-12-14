@@ -1,0 +1,26 @@
+Pengujian 9
+No              : 9
+Jam             : 19:54:24
+Cuaca           : Cerah
+Dari → Ke       : Pos Pondokan → Pos Pondokan (P03 → P03)
+Mode            : Keduanya
+Jalur diblokir  : 0
+Beban rute A*   : 0.0
+Beban rute BFS  : 0.0
+Lebih ringan    : -
+Hasil           : Sesuai
+Catatan         : -
+Waktu proses    : 0.1 ms
+
+Jalur A*        : P03
+Jalur BFS       : P03
+
+Daftar jalur diblokir:
+- Tidak ada jalur yang diblokir.
+
+Pemeriksaan:
+1. Tidak melewati jalur diblokir: Sesuai (Semua segmen bebas jalur diblokir)
+2. Mencapai tujuan: Sesuai (Rute valid dari P03 sampai P03)
+3. A* paling ringan: Sesuai (Beban A* (0.0) sama dengan oracle (0))
+4. A* tidak lebih berat dari BFS: Sesuai (Beban A* (0.0) <= beban BFS (0.0))
+5. Tanpa error: Sesuai (Selesai tanpa error)

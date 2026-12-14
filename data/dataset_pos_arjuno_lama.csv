@@ -1,0 +1,13 @@
+id_pos,nama_pos,latitude,longitude,elevasi_mdpl,tipe_pos
+P01,Puncak Arjuno (Ogal-Agil),-7.7252,112.5894,3339,puncak
+P02,Lembah Kidang,-7.7345,112.5835,2850,pos_transit
+P03,Pos Pondokan,-7.7295,112.6030,2420,pos_transit
+P04,Jalur Pintas Batu Besar,-7.7160,112.6220,2100,pos_transit
+P05,Pos Kop-Kopan,-7.7205,112.6155,1750,pos_transit
+P06,Jalur Sungai Welirang,-7.7110,112.6250,1520,pos_transit
+P07,Pos Pet Bocor,-7.7075,112.6315,1180,pos_transit
+P08,Basecamp Tretes,-7.7015,112.6405,860,basecamp
+P09,Pos 4 Lali Jiwo,-7.7435,112.6065,2500,pos_transit
+P10,Pos 3 Mahapena,-7.7565,112.6285,1720,pos_transit
+P11,Basecamp Purwosari,-7.7740,112.6600,720,basecamp
+

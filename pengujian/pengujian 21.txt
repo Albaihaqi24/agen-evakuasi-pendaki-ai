@@ -1,0 +1,34 @@
+Pengujian 21
+No              : 21
+Jam             : 19:54:24
+Cuaca           : Sangat buruk
+Dari → Ke       : Puncak Arjuno (Ogal-Agil) → Basecamp Purwosari (P01 → P11)
+Mode            : Keduanya
+Jalur diblokir  : 9
+Beban rute A*   : 22.9
+Beban rute BFS  : 22.9
+Lebih ringan    : 0.0%
+Hasil           : Sesuai
+Catatan         : -
+Waktu proses    : 0.2 ms
+
+Jalur A*        : P01 → P02 → P09 → P10 → P11
+Jalur BFS       : P01 → P02 → P09 → P10 → P11
+
+Daftar jalur diblokir:
+- Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP
+- Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP
+- Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP
+- Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP
+- Pos Pondokan (P03) <-> Jalur Pintas Batu Besar (P04): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP
+- Jalur Pintas Batu Besar (P04) <-> Pos Kop-Kopan (P05): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP
+- Jalur Pintas Batu Besar (P04) <-> Jalur Sungai Welirang (P06): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP
+- Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP
+- Pos Pondokan (P03) <-> Pos 4 Lali Jiwo (P09): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP
+
+Pemeriksaan:
+1. Tidak melewati jalur diblokir: Sesuai (Semua segmen bebas jalur diblokir)
+2. Mencapai tujuan: Sesuai (Rute valid dari P01 sampai P11)
+3. A* paling ringan: Sesuai (Beban A* (22.86) sama dengan oracle (22.86))
+4. A* tidak lebih berat dari BFS: Sesuai (Beban A* (22.86) <= beban BFS (22.86))
+5. Tanpa error: Sesuai (Selesai tanpa error)

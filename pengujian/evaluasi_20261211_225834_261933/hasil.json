@@ -1,0 +1,2355 @@
+{
+  "dibuat_pada": "2026-12-11T22:58:34.261933+07:00",
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "waktu": {
+    "skenario": "ekstrem",
+    "start": "P01",
+    "goal": "P08",
+    "penutupan_manual": [],
+    "pengulangan_per_algoritma": 20,
+    "pemanasan_per_algoritma": 5,
+    "resolusi_timer_detik": 1e-07,
+    "percobaan": [
+      {
+        "percobaan": 1,
+        "astar": {
+          "waktu_ns": 77500,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "bfs": {
+          "waktu_ns": 29200,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 2,
+        "bfs": {
+          "waktu_ns": 13400,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "astar": {
+          "waktu_ns": 104000,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 3,
+        "astar": {
+          "waktu_ns": 61300,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "bfs": {
+          "waktu_ns": 8000,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 4,
+        "bfs": {
+          "waktu_ns": 6400,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "astar": {
+          "waktu_ns": 42100,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 5,
+        "astar": {
+          "waktu_ns": 41600,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "bfs": {
+          "waktu_ns": 6800,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 6,
+        "bfs": {
+          "waktu_ns": 5900,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "astar": {
+          "waktu_ns": 40800,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 7,
+        "astar": {
+          "waktu_ns": 50400,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "bfs": {
+          "waktu_ns": 7200,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 8,
+        "bfs": {
+          "waktu_ns": 5800,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "astar": {
+          "waktu_ns": 42400,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 9,
+        "astar": {
+          "waktu_ns": 42800,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "bfs": {
+          "waktu_ns": 6800,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 10,
+        "bfs": {
+          "waktu_ns": 6100,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "astar": {
+          "waktu_ns": 41900,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 11,
+        "astar": {
+          "waktu_ns": 42300,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "bfs": {
+          "waktu_ns": 6800,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 12,
+        "bfs": {
+          "waktu_ns": 6000,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "astar": {
+          "waktu_ns": 41400,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 13,
+        "astar": {
+          "waktu_ns": 42200,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "bfs": {
+          "waktu_ns": 6100,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 14,
+        "bfs": {
+          "waktu_ns": 6000,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "astar": {
+          "waktu_ns": 40900,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 15,
+        "astar": {
+          "waktu_ns": 41100,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "bfs": {
+          "waktu_ns": 6200,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 16,
+        "bfs": {
+          "waktu_ns": 5800,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "astar": {
+          "waktu_ns": 41300,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 17,
+        "astar": {
+          "waktu_ns": 41200,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "bfs": {
+          "waktu_ns": 6500,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 18,
+        "bfs": {
+          "waktu_ns": 5600,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "astar": {
+          "waktu_ns": 43100,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 19,
+        "astar": {
+          "waktu_ns": 43000,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "bfs": {
+          "waktu_ns": 6300,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      },
+      {
+        "percobaan": 20,
+        "bfs": {
+          "waktu_ns": 5700,
+          "biaya": 23.7,
+          "langkah": 2,
+          "rute": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "sesuai": true
+        },
+        "astar": {
+          "waktu_ns": 40700,
+          "biaya": 19.33,
+          "langkah": 5,
+          "rute": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "sesuai": true
+        }
+      }
+    ],
+    "statistik": {
+      "astar": {
+        "jumlah": 20,
+        "mean_ms": 0.0481,
+        "median_ms": 0.04215,
+        "modus_ms": [
+          0.041
+        ],
+        "frekuensi_modus": 7,
+        "pembulatan_modus_ms": 0.001,
+        "standar_deviasi_sampel_ms": 0.01591599658734636,
+        "variasi_relatif_persen": 33.089389994483085,
+        "minimum_ms": 0.0407,
+        "maksimum_ms": 0.104
+      },
+      "bfs": {
+        "jumlah": 20,
+        "mean_ms": 0.00783,
+        "median_ms": 0.00625,
+        "modus_ms": [
+          0.006
+        ],
+        "frekuensi_modus": 13,
+        "pembulatan_modus_ms": 0.001,
+        "standar_deviasi_sampel_ms": 0.005302839358603832,
+        "variasi_relatif_persen": 67.72464059519581,
+        "minimum_ms": 0.0056,
+        "maksimum_ms": 0.0292
+      }
+    },
+    "semua_sesuai": true
+  },
+  "kebenaran": {
+    "jumlah": 20,
+    "sesuai": 20,
+    "gagal": 0,
+    "rr_sistem_persen": 100.0,
+    "astar_sesuai": 20,
+    "bfs_sesuai": 20,
+    "jumlah_terjangkau": 16,
+    "astar_optimal_terjangkau": 16,
+    "jumlah_tidak_terjangkau": 4,
+    "kasus": [
+      {
+        "no": 1,
+        "kasus": "Puncak ke Tretes",
+        "skenario": "cerah",
+        "start": "P01",
+        "goal": "P08",
+        "penutupan_manual": [],
+        "terjangkau": true,
+        "acuan_biaya": 11.41,
+        "acuan_langkah": 2.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "cerah",
+          "start": "P01",
+          "goal": "P08",
+          "mode": "both",
+          "jalur_diblokir": 0,
+          "daftar_jalur_diblokir": [],
+          "beban_astar": 11.41,
+          "langkah_astar": 5,
+          "jalur_astar": [
+            "P01",
+            "P03",
+            "P05",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "beban_bfs": 21.7,
+          "langkah_bfs": 2,
+          "jalur_bfs": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "lebih_ringan": 47.4,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P01 sampai P08"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (11.41) sama dengan oracle (11.41)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (11.41) <= beban BFS (21.7)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.254
+        }
+      },
+      {
+        "no": 2,
+        "kasus": "Puncak ke Purwosari",
+        "skenario": "cerah",
+        "start": "P01",
+        "goal": "P11",
+        "penutupan_manual": [],
+        "terjangkau": true,
+        "acuan_biaya": 15.8,
+        "acuan_langkah": 3.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "cerah",
+          "start": "P01",
+          "goal": "P11",
+          "mode": "both",
+          "jalur_diblokir": 0,
+          "daftar_jalur_diblokir": [],
+          "beban_astar": 15.8,
+          "langkah_astar": 3,
+          "jalur_astar": [
+            "P01",
+            "P09",
+            "P10",
+            "P11"
+          ],
+          "beban_bfs": 15.8,
+          "langkah_bfs": 3,
+          "jalur_bfs": [
+            "P01",
+            "P09",
+            "P10",
+            "P11"
+          ],
+          "lebih_ringan": 0.0,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P01 sampai P11"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (15.8) sama dengan oracle (15.8)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (15.8) <= beban BFS (15.8)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.231
+        }
+      },
+      {
+        "no": 3,
+        "kasus": "Rute balik dengan penutupan manual",
+        "skenario": "cerah",
+        "start": "P08",
+        "goal": "P01",
+        "penutupan_manual": [
+          [
+            "P05",
+            "P07"
+          ]
+        ],
+        "terjangkau": true,
+        "acuan_biaya": 11.41,
+        "acuan_langkah": 2.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "cerah",
+          "start": "P08",
+          "goal": "P01",
+          "mode": "both",
+          "jalur_diblokir": 1,
+          "daftar_jalur_diblokir": [
+            "Pos Kop-Kopan (P05) <-> Pos Pet Bocor (P07): MANUAL: jalur ditutup oleh operator simulasi SAR"
+          ],
+          "beban_astar": 11.41,
+          "langkah_astar": 5,
+          "jalur_astar": [
+            "P08",
+            "P07",
+            "P06",
+            "P05",
+            "P03",
+            "P01"
+          ],
+          "beban_bfs": 21.7,
+          "langkah_bfs": 2,
+          "jalur_bfs": [
+            "P08",
+            "P04",
+            "P01"
+          ],
+          "lebih_ringan": 47.4,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P08 sampai P01"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (11.41) sama dengan oracle (11.41)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (11.41) <= beban BFS (21.7)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.219
+        }
+      },
+      {
+        "no": 4,
+        "kasus": "Pos awal terisolasi",
+        "skenario": "cerah",
+        "start": "P01",
+        "goal": "P08",
+        "penutupan_manual": [
+          [
+            "P01",
+            "P04"
+          ],
+          [
+            "P01",
+            "P02"
+          ],
+          [
+            "P01",
+            "P03"
+          ],
+          [
+            "P01",
+            "P09"
+          ]
+        ],
+        "terjangkau": false,
+        "acuan_biaya": null,
+        "acuan_langkah": null,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "cerah",
+          "start": "P01",
+          "goal": "P08",
+          "mode": "both",
+          "jalur_diblokir": 4,
+          "daftar_jalur_diblokir": [
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Jalur Pintas Batu Besar (P04): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Lembah Kidang (P02): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): MANUAL: jalur ditutup oleh operator simulasi SAR"
+          ],
+          "beban_astar": null,
+          "langkah_astar": null,
+          "jalur_astar": [],
+          "beban_bfs": null,
+          "langkah_bfs": null,
+          "jalur_bfs": [],
+          "lebih_ringan": null,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Melaporkan tidak ada rute karena tujuan tidak dapat dicapai"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Konsisten tidak ada rute dengan oracle"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Keduanya melaporkan tidak ada rute"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.115
+        }
+      },
+      {
+        "no": 5,
+        "kasus": "Pos awal sama dengan tujuan",
+        "skenario": "cerah",
+        "start": "P03",
+        "goal": "P03",
+        "penutupan_manual": [],
+        "terjangkau": true,
+        "acuan_biaya": 0.0,
+        "acuan_langkah": 0.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "cerah",
+          "start": "P03",
+          "goal": "P03",
+          "mode": "both",
+          "jalur_diblokir": 0,
+          "daftar_jalur_diblokir": [],
+          "beban_astar": 0.0,
+          "langkah_astar": 0,
+          "jalur_astar": [
+            "P03"
+          ],
+          "beban_bfs": 0.0,
+          "langkah_bfs": 0,
+          "jalur_bfs": [
+            "P03"
+          ],
+          "lebih_ringan": null,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P03 sampai P03"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (0.0) sama dengan oracle (0)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (0.0) <= beban BFS (0.0)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.107
+        }
+      },
+      {
+        "no": 6,
+        "kasus": "Puncak ke Tretes",
+        "skenario": "hujan",
+        "start": "P01",
+        "goal": "P08",
+        "penutupan_manual": [],
+        "terjangkau": true,
+        "acuan_biaya": 14.33,
+        "acuan_langkah": 2.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "hujan",
+          "start": "P01",
+          "goal": "P08",
+          "mode": "both",
+          "jalur_diblokir": 5,
+          "daftar_jalur_diblokir": [
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP",
+            "Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP"
+          ],
+          "beban_astar": 14.33,
+          "langkah_astar": 5,
+          "jalur_astar": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "beban_bfs": 21.7,
+          "langkah_bfs": 2,
+          "jalur_bfs": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "lebih_ringan": 34.0,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P01 sampai P08"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (14.33) sama dengan oracle (14.33)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (14.33) <= beban BFS (21.7)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.208
+        }
+      },
+      {
+        "no": 7,
+        "kasus": "Puncak ke Purwosari",
+        "skenario": "hujan",
+        "start": "P01",
+        "goal": "P11",
+        "penutupan_manual": [],
+        "terjangkau": true,
+        "acuan_biaya": 18.75,
+        "acuan_langkah": 4.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "hujan",
+          "start": "P01",
+          "goal": "P11",
+          "mode": "both",
+          "jalur_diblokir": 5,
+          "daftar_jalur_diblokir": [
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP",
+            "Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP"
+          ],
+          "beban_astar": 18.75,
+          "langkah_astar": 5,
+          "jalur_astar": [
+            "P01",
+            "P02",
+            "P03",
+            "P09",
+            "P10",
+            "P11"
+          ],
+          "beban_bfs": 29.9,
+          "langkah_bfs": 4,
+          "jalur_bfs": [
+            "P01",
+            "P04",
+            "P05",
+            "P10",
+            "P11"
+          ],
+          "lebih_ringan": 37.3,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P01 sampai P11"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (18.75) sama dengan oracle (18.75)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (18.75) <= beban BFS (29.9)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.204
+        }
+      },
+      {
+        "no": 8,
+        "kasus": "Rute balik dengan penutupan manual",
+        "skenario": "hujan",
+        "start": "P08",
+        "goal": "P01",
+        "penutupan_manual": [
+          [
+            "P05",
+            "P07"
+          ]
+        ],
+        "terjangkau": true,
+        "acuan_biaya": 19.25,
+        "acuan_langkah": 2.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "hujan",
+          "start": "P08",
+          "goal": "P01",
+          "mode": "both",
+          "jalur_diblokir": 6,
+          "daftar_jalur_diblokir": [
+            "Pos Kop-Kopan (P05) <-> Pos Pet Bocor (P07): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP",
+            "Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP"
+          ],
+          "beban_astar": 19.25,
+          "langkah_astar": 4,
+          "jalur_astar": [
+            "P08",
+            "P04",
+            "P03",
+            "P02",
+            "P01"
+          ],
+          "beban_bfs": 21.7,
+          "langkah_bfs": 2,
+          "jalur_bfs": [
+            "P08",
+            "P04",
+            "P01"
+          ],
+          "lebih_ringan": 11.3,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P08 sampai P01"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (19.25) sama dengan oracle (19.25)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (19.25) <= beban BFS (21.7)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.256
+        }
+      },
+      {
+        "no": 9,
+        "kasus": "Pos awal terisolasi",
+        "skenario": "hujan",
+        "start": "P01",
+        "goal": "P08",
+        "penutupan_manual": [
+          [
+            "P01",
+            "P04"
+          ],
+          [
+            "P01",
+            "P02"
+          ],
+          [
+            "P01",
+            "P03"
+          ],
+          [
+            "P01",
+            "P09"
+          ]
+        ],
+        "terjangkau": false,
+        "acuan_biaya": null,
+        "acuan_langkah": null,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "hujan",
+          "start": "P01",
+          "goal": "P08",
+          "mode": "both",
+          "jalur_diblokir": 7,
+          "daftar_jalur_diblokir": [
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Jalur Pintas Batu Besar (P04): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Lembah Kidang (P02): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): MANUAL: jalur ditutup oleh operator simulasi SAR; R1: hujan_lebat AND medan_curam → risiko_longsor",
+            "Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): MANUAL: jalur ditutup oleh operator simulasi SAR; R1: hujan_lebat AND medan_curam → risiko_longsor"
+          ],
+          "beban_astar": null,
+          "langkah_astar": null,
+          "jalur_astar": [],
+          "beban_bfs": null,
+          "langkah_bfs": null,
+          "jalur_bfs": [],
+          "lebih_ringan": null,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Melaporkan tidak ada rute karena tujuan tidak dapat dicapai"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Konsisten tidak ada rute dengan oracle"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Keduanya melaporkan tidak ada rute"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.12
+        }
+      },
+      {
+        "no": 10,
+        "kasus": "Pos awal sama dengan tujuan",
+        "skenario": "hujan",
+        "start": "P03",
+        "goal": "P03",
+        "penutupan_manual": [],
+        "terjangkau": true,
+        "acuan_biaya": 0.0,
+        "acuan_langkah": 0.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "hujan",
+          "start": "P03",
+          "goal": "P03",
+          "mode": "both",
+          "jalur_diblokir": 5,
+          "daftar_jalur_diblokir": [
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP",
+            "Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP"
+          ],
+          "beban_astar": 0.0,
+          "langkah_astar": 0,
+          "jalur_astar": [
+            "P03"
+          ],
+          "beban_bfs": 0.0,
+          "langkah_bfs": 0,
+          "jalur_bfs": [
+            "P03"
+          ],
+          "lebih_ringan": null,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P03 sampai P03"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (0.0) sama dengan oracle (0)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (0.0) <= beban BFS (0.0)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.126
+        }
+      },
+      {
+        "no": 11,
+        "kasus": "Puncak ke Tretes",
+        "skenario": "kabut",
+        "start": "P01",
+        "goal": "P08",
+        "penutupan_manual": [],
+        "terjangkau": true,
+        "acuan_biaya": 15.55,
+        "acuan_langkah": 2.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "kabut",
+          "start": "P01",
+          "goal": "P08",
+          "mode": "both",
+          "jalur_diblokir": 4,
+          "daftar_jalur_diblokir": [
+            "Pos Pondokan (P03) <-> Jalur Pintas Batu Besar (P04): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Pos Kop-Kopan (P05): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Jalur Sungai Welirang (P06): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Pos 4 Lali Jiwo (P09): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+          ],
+          "beban_astar": 15.55,
+          "langkah_astar": 4,
+          "jalur_astar": [
+            "P01",
+            "P03",
+            "P05",
+            "P06",
+            "P08"
+          ],
+          "beban_bfs": 23.7,
+          "langkah_bfs": 2,
+          "jalur_bfs": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "lebih_ringan": 34.4,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P01 sampai P08"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (15.55) sama dengan oracle (15.55)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (15.55) <= beban BFS (23.7)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.209
+        }
+      },
+      {
+        "no": 12,
+        "kasus": "Puncak ke Purwosari",
+        "skenario": "kabut",
+        "start": "P01",
+        "goal": "P11",
+        "penutupan_manual": [],
+        "terjangkau": true,
+        "acuan_biaya": 18.8,
+        "acuan_langkah": 3.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "kabut",
+          "start": "P01",
+          "goal": "P11",
+          "mode": "both",
+          "jalur_diblokir": 4,
+          "daftar_jalur_diblokir": [
+            "Pos Pondokan (P03) <-> Jalur Pintas Batu Besar (P04): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Pos Kop-Kopan (P05): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Jalur Sungai Welirang (P06): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Pos 4 Lali Jiwo (P09): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+          ],
+          "beban_astar": 18.8,
+          "langkah_astar": 3,
+          "jalur_astar": [
+            "P01",
+            "P09",
+            "P10",
+            "P11"
+          ],
+          "beban_bfs": 18.8,
+          "langkah_bfs": 3,
+          "jalur_bfs": [
+            "P01",
+            "P09",
+            "P10",
+            "P11"
+          ],
+          "lebih_ringan": 0.0,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P01 sampai P11"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (18.8) sama dengan oracle (18.8)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (18.8) <= beban BFS (18.8)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.194
+        }
+      },
+      {
+        "no": 13,
+        "kasus": "Rute balik dengan penutupan manual",
+        "skenario": "kabut",
+        "start": "P08",
+        "goal": "P01",
+        "penutupan_manual": [
+          [
+            "P05",
+            "P07"
+          ]
+        ],
+        "terjangkau": true,
+        "acuan_biaya": 15.549999999999999,
+        "acuan_langkah": 2.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "kabut",
+          "start": "P08",
+          "goal": "P01",
+          "mode": "both",
+          "jalur_diblokir": 5,
+          "daftar_jalur_diblokir": [
+            "Pos Kop-Kopan (P05) <-> Pos Pet Bocor (P07): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Pos Pondokan (P03) <-> Jalur Pintas Batu Besar (P04): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Pos Kop-Kopan (P05): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Jalur Sungai Welirang (P06): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Pos 4 Lali Jiwo (P09): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+          ],
+          "beban_astar": 15.55,
+          "langkah_astar": 4,
+          "jalur_astar": [
+            "P08",
+            "P06",
+            "P05",
+            "P03",
+            "P01"
+          ],
+          "beban_bfs": 23.7,
+          "langkah_bfs": 2,
+          "jalur_bfs": [
+            "P08",
+            "P04",
+            "P01"
+          ],
+          "lebih_ringan": 34.4,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P08 sampai P01"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (15.55) sama dengan oracle (15.55)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (15.55) <= beban BFS (23.7)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.395
+        }
+      },
+      {
+        "no": 14,
+        "kasus": "Pos awal terisolasi",
+        "skenario": "kabut",
+        "start": "P01",
+        "goal": "P08",
+        "penutupan_manual": [
+          [
+            "P01",
+            "P04"
+          ],
+          [
+            "P01",
+            "P02"
+          ],
+          [
+            "P01",
+            "P03"
+          ],
+          [
+            "P01",
+            "P09"
+          ]
+        ],
+        "terjangkau": false,
+        "acuan_biaya": null,
+        "acuan_langkah": null,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "kabut",
+          "start": "P01",
+          "goal": "P08",
+          "mode": "both",
+          "jalur_diblokir": 8,
+          "daftar_jalur_diblokir": [
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Jalur Pintas Batu Besar (P04): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Lembah Kidang (P02): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Pos Pondokan (P03) <-> Jalur Pintas Batu Besar (P04): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Pos Kop-Kopan (P05): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Jalur Sungai Welirang (P06): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Pos Pondokan (P03) <-> Pos 4 Lali Jiwo (P09): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+          ],
+          "beban_astar": null,
+          "langkah_astar": null,
+          "jalur_astar": [],
+          "beban_bfs": null,
+          "langkah_bfs": null,
+          "jalur_bfs": [],
+          "lebih_ringan": null,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Melaporkan tidak ada rute karena tujuan tidak dapat dicapai"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Konsisten tidak ada rute dengan oracle"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Keduanya melaporkan tidak ada rute"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.133
+        }
+      },
+      {
+        "no": 15,
+        "kasus": "Pos awal sama dengan tujuan",
+        "skenario": "kabut",
+        "start": "P03",
+        "goal": "P03",
+        "penutupan_manual": [],
+        "terjangkau": true,
+        "acuan_biaya": 0.0,
+        "acuan_langkah": 0.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "kabut",
+          "start": "P03",
+          "goal": "P03",
+          "mode": "both",
+          "jalur_diblokir": 4,
+          "daftar_jalur_diblokir": [
+            "Pos Pondokan (P03) <-> Jalur Pintas Batu Besar (P04): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Pos Kop-Kopan (P05): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Jalur Sungai Welirang (P06): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Pos 4 Lali Jiwo (P09): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+          ],
+          "beban_astar": 0.0,
+          "langkah_astar": 0,
+          "jalur_astar": [
+            "P03"
+          ],
+          "beban_bfs": 0.0,
+          "langkah_bfs": 0,
+          "jalur_bfs": [
+            "P03"
+          ],
+          "lebih_ringan": null,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P03 sampai P03"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (0.0) sama dengan oracle (0)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (0.0) <= beban BFS (0.0)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.187
+        }
+      },
+      {
+        "no": 16,
+        "kasus": "Puncak ke Tretes",
+        "skenario": "ekstrem",
+        "start": "P01",
+        "goal": "P08",
+        "penutupan_manual": [],
+        "terjangkau": true,
+        "acuan_biaya": 19.33,
+        "acuan_langkah": 2.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "ekstrem",
+          "start": "P01",
+          "goal": "P08",
+          "mode": "both",
+          "jalur_diblokir": 9,
+          "daftar_jalur_diblokir": [
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP",
+            "Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Jalur Pintas Batu Besar (P04): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Pos Kop-Kopan (P05): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Jalur Sungai Welirang (P06): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Pos 4 Lali Jiwo (P09): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+          ],
+          "beban_astar": 19.33,
+          "langkah_astar": 5,
+          "jalur_astar": [
+            "P01",
+            "P02",
+            "P03",
+            "P05",
+            "P07",
+            "P08"
+          ],
+          "beban_bfs": 23.7,
+          "langkah_bfs": 2,
+          "jalur_bfs": [
+            "P01",
+            "P04",
+            "P08"
+          ],
+          "lebih_ringan": 18.4,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P01 sampai P08"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (19.33) sama dengan oracle (19.33)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (19.33) <= beban BFS (23.7)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.228
+        }
+      },
+      {
+        "no": 17,
+        "kasus": "Puncak ke Purwosari",
+        "skenario": "ekstrem",
+        "start": "P01",
+        "goal": "P11",
+        "penutupan_manual": [],
+        "terjangkau": true,
+        "acuan_biaya": 22.86,
+        "acuan_langkah": 4.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "ekstrem",
+          "start": "P01",
+          "goal": "P11",
+          "mode": "both",
+          "jalur_diblokir": 9,
+          "daftar_jalur_diblokir": [
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP",
+            "Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Jalur Pintas Batu Besar (P04): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Pos Kop-Kopan (P05): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Jalur Sungai Welirang (P06): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Pos 4 Lali Jiwo (P09): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+          ],
+          "beban_astar": 22.86,
+          "langkah_astar": 4,
+          "jalur_astar": [
+            "P01",
+            "P02",
+            "P09",
+            "P10",
+            "P11"
+          ],
+          "beban_bfs": 22.86,
+          "langkah_bfs": 4,
+          "jalur_bfs": [
+            "P01",
+            "P02",
+            "P09",
+            "P10",
+            "P11"
+          ],
+          "lebih_ringan": 0.0,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P01 sampai P11"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (22.86) sama dengan oracle (22.86)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (22.86) <= beban BFS (22.86)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.208
+        }
+      },
+      {
+        "no": 18,
+        "kasus": "Rute balik dengan penutupan manual",
+        "skenario": "ekstrem",
+        "start": "P08",
+        "goal": "P01",
+        "penutupan_manual": [
+          [
+            "P05",
+            "P07"
+          ]
+        ],
+        "terjangkau": true,
+        "acuan_biaya": 23.7,
+        "acuan_langkah": 2.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "ekstrem",
+          "start": "P08",
+          "goal": "P01",
+          "mode": "both",
+          "jalur_diblokir": 10,
+          "daftar_jalur_diblokir": [
+            "Pos Kop-Kopan (P05) <-> Pos Pet Bocor (P07): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP",
+            "Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Jalur Pintas Batu Besar (P04): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Pos Kop-Kopan (P05): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Jalur Sungai Welirang (P06): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Pos 4 Lali Jiwo (P09): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+          ],
+          "beban_astar": 23.7,
+          "langkah_astar": 2,
+          "jalur_astar": [
+            "P08",
+            "P04",
+            "P01"
+          ],
+          "beban_bfs": 23.7,
+          "langkah_bfs": 2,
+          "jalur_bfs": [
+            "P08",
+            "P04",
+            "P01"
+          ],
+          "lebih_ringan": 0.0,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P08 sampai P01"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (23.7) sama dengan oracle (23.7)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (23.7) <= beban BFS (23.7)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.165
+        }
+      },
+      {
+        "no": 19,
+        "kasus": "Pos awal terisolasi",
+        "skenario": "ekstrem",
+        "start": "P01",
+        "goal": "P08",
+        "penutupan_manual": [
+          [
+            "P01",
+            "P04"
+          ],
+          [
+            "P01",
+            "P02"
+          ],
+          [
+            "P01",
+            "P03"
+          ],
+          [
+            "P01",
+            "P09"
+          ]
+        ],
+        "terjangkau": false,
+        "acuan_biaya": null,
+        "acuan_langkah": null,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "ekstrem",
+          "start": "P01",
+          "goal": "P08",
+          "mode": "both",
+          "jalur_diblokir": 11,
+          "daftar_jalur_diblokir": [
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Jalur Pintas Batu Besar (P04): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Lembah Kidang (P02): MANUAL: jalur ditutup oleh operator simulasi SAR",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): MANUAL: jalur ditutup oleh operator simulasi SAR; R1: hujan_lebat AND medan_curam → risiko_longsor",
+            "Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Jalur Pintas Batu Besar (P04): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Pos Kop-Kopan (P05): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Jalur Sungai Welirang (P06): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): MANUAL: jalur ditutup oleh operator simulasi SAR; R1: hujan_lebat AND medan_curam → risiko_longsor",
+            "Pos Pondokan (P03) <-> Pos 4 Lali Jiwo (P09): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+          ],
+          "beban_astar": null,
+          "langkah_astar": null,
+          "jalur_astar": [],
+          "beban_bfs": null,
+          "langkah_bfs": null,
+          "jalur_bfs": [],
+          "lebih_ringan": null,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Melaporkan tidak ada rute karena tujuan tidak dapat dicapai"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Konsisten tidak ada rute dengan oracle"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Keduanya melaporkan tidak ada rute"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.137
+        }
+      },
+      {
+        "no": 20,
+        "kasus": "Pos awal sama dengan tujuan",
+        "skenario": "ekstrem",
+        "start": "P03",
+        "goal": "P03",
+        "penutupan_manual": [],
+        "terjangkau": true,
+        "acuan_biaya": 0.0,
+        "acuan_langkah": 0.0,
+        "astar_sesuai": true,
+        "bfs_sesuai": true,
+        "evaluasi": {
+          "jam": "22:58:34",
+          "skenario": "ekstrem",
+          "start": "P03",
+          "goal": "P03",
+          "mode": "both",
+          "jalur_diblokir": 9,
+          "daftar_jalur_diblokir": [
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos Pondokan (P03): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP",
+            "Pos Kop-Kopan (P05) <-> Jalur Sungai Welirang (P06): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Pos Pet Bocor (P07): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Jalur Sungai Welirang (P06) <-> Basecamp Tretes (P08): R2: hujan_lebat AND jalur_sungai → risiko_banjir_bandang; R4: risiko_banjir_bandang → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Jalur Pintas Batu Besar (P04): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Pos Kop-Kopan (P05): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Jalur Pintas Batu Besar (P04) <-> Jalur Sungai Welirang (P06): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP",
+            "Puncak Arjuno (Ogal-Agil) (P01) <-> Pos 4 Lali Jiwo (P09): R1: hujan_lebat AND medan_curam → risiko_longsor; R4: risiko_longsor → JALUR_DITUTUP",
+            "Pos Pondokan (P03) <-> Pos 4 Lali Jiwo (P09): R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh; R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+          ],
+          "beban_astar": 0.0,
+          "langkah_astar": 0,
+          "jalur_astar": [
+            "P03"
+          ],
+          "beban_bfs": 0.0,
+          "langkah_bfs": 0,
+          "jalur_bfs": [
+            "P03"
+          ],
+          "lebih_ringan": null,
+          "cek": [
+            {
+              "no": 1,
+              "nama": "Tidak melewati jalur diblokir",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Semua segmen bebas jalur diblokir"
+            },
+            {
+              "no": 2,
+              "nama": "Mencapai tujuan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Rute valid dari P03 sampai P03"
+            },
+            {
+              "no": 3,
+              "nama": "A* paling ringan",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (0.0) sama dengan oracle (0)"
+            },
+            {
+              "no": 4,
+              "nama": "A* tidak lebih berat dari BFS",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Beban A* (0.0) <= beban BFS (0.0)"
+            },
+            {
+              "no": 5,
+              "nama": "Tanpa error",
+              "lulus": true,
+              "status": "Sesuai",
+              "detail": "Selesai tanpa error"
+            }
+          ],
+          "hasil": "Sesuai",
+          "catatan": "",
+          "waktu_proses_ms": 0.136
+        }
+      }
+    ]
+  },
+  "semua_sesuai": true
+}

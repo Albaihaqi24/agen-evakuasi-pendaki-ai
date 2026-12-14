@@ -1,0 +1,54 @@
+HASIL 20 PERCOBAAN PROJECT MOUNTAIN SAR EVACUATION AI
+Waktu: 2026-12-11T19:54:24.966647+07:00
+Metode: otomatis melalui evaluasi_kasus; bukan klik GUI atau pemeriksaan similarity/plagiarisme.
+Cakupan: 4 cuaca x 5 kasus berbeda; setiap kasus menjalankan A* dan BFS.
+Pemeriksaan: bebas jalur diblokir, tujuan tercapai atau tidak terjangkau dilaporkan benar,
+beban A* sesuai Dijkstra, beban A* <= BFS, dan selesai tanpa error.
+
+01. Pengujian 5: cerah; Puncak ke Tretes; P01->P08; manual=-;   A*=11.41; BFS=21.7; hasil=Sesuai; waktu=0.286 ms
+02. Pengujian 6: cerah; Puncak ke Purwosari; P01->P11; manual=-; A*=15.8; BFS=15.8; hasil=Sesuai; waktu=0.197 ms
+03. Pengujian 7: cerah; Rute balik dengan penutupan manual; P08->P01; manual=P05-P07; A*=11.41; BFS=21.7; hasil=Sesuai; waktu=0.189 ms
+04. Pengujian 8: cerah; Pos awal terisolasi; P01->P08; manual=P01-P04, P01-P02, P01-P03, P01-P09; A*=None; BFS=None; hasil=Sesuai; waktu=0.14 ms
+05. Pengujian 9: cerah; Pos awal sama dengan tujuan; P03->P03; manual=-; A*=0.0; BFS=0.0; hasil=Sesuai; waktu=0.118 ms
+06. Pengujian 10: hujan; Puncak ke Tretes; P01->P08; manual=-; A*=14.33; BFS=21.7; hasil=Sesuai; waktu=0.204 ms
+07. Pengujian 11: hujan; Puncak ke Purwosari; P01->P11; manual=-; A*=18.75; BFS=29.9; hasil=Sesuai; waktu=0.202 ms
+08. Pengujian 12: hujan; Rute balik dengan penutupan manual; P08->P01; manual=P05-P07; A*=19.25; BFS=21.7; hasil=Sesuai; waktu=0.192 ms
+09. Pengujian 13: hujan; Pos awal terisolasi; P01->P08; manual=P01-P04, P01-P02, P01-P03, P01-P09; A*=None; BFS=None; hasil=Sesuai; waktu=0.14 ms
+10. Pengujian 14: hujan; Pos awal sama dengan tujuan; P03->P03; manual=-; A*=0.0; BFS=0.0; hasil=Sesuai; waktu=0.136 ms
+11. Pengujian 15: kabut; Puncak ke Tretes; P01->P08; manual=-; A*=15.55; BFS=23.7; hasil=Sesuai; waktu=0.253 ms
+12. Pengujian 16: kabut; Puncak ke Purwosari; P01->P11; manual=-; A*=18.8; BFS=18.8; hasil=Sesuai; waktu=0.2 ms
+13. Pengujian 17: kabut; Rute balik dengan penutupan manual; P08->P01; manual=P05-P07; A*=15.55; BFS=23.7; hasil=Sesuai; waktu=0.182 ms
+14. Pengujian 18: kabut; Pos awal terisolasi; P01->P08; manual=P01-P04, P01-P02, P01-P03, P01-P09; A*=None; BFS=None; hasil=Sesuai; waktu=0.131 ms
+15. Pengujian 19: kabut; Pos awal sama dengan tujuan; P03->P03; manual=-; A*=0.0; BFS=0.0; hasil=Sesuai; waktu=0.142 ms
+16. Pengujian 20: ekstrem; Puncak ke Tretes; P01->P08; manual=-; A*=19.33; BFS=23.7; hasil=Sesuai; waktu=0.202 ms
+17. Pengujian 21: ekstrem; Puncak ke Purwosari; P01->P11; manual=-; A*=22.86; BFS=22.86; hasil=Sesuai; waktu=0.202 ms
+18. Pengujian 22: ekstrem; Rute balik dengan penutupan manual; P08->P01; manual=P05-P07; A*=23.7; BFS=23.7; hasil=Sesuai; waktu=0.167 ms
+19. Pengujian 23: ekstrem; Pos awal terisolasi; P01->P08; manual=P01-P04, P01-P02, P01-P03, P01-P09; A*=None; BFS=None; hasil=Sesuai; waktu=0.135 ms
+20. Pengujian 24: ekstrem; Pos awal sama dengan tujuan; P03->P03; manual=-; A*=0.0; BFS=0.0; hasil=Sesuai; waktu=0.152 ms
+
+Total: 20; lulus: 20; gagal: 0.
+Beban None pada pos terisolasi berarti tidak ada rute, sesuai hasil yang diharapkan.
+Beban 0 pada pos awal = tujuan adalah hasil yang diharapkan.
+Batas pemeriksaan: tampilan peta, interaksi GUI, dan similarity/plagiarisme tidak diuji.
+
+Berkas detail:
+pengujian 5.txt
+pengujian 6.txt
+pengujian 7.txt
+pengujian 8.txt
+pengujian 9.txt
+pengujian 10.txt
+pengujian 11.txt
+pengujian 12.txt
+pengujian 13.txt
+pengujian 14.txt
+pengujian 15.txt
+pengujian 16.txt
+pengujian 17.txt
+pengujian 18.txt
+pengujian 19.txt
+pengujian 20.txt
+pengujian 21.txt
+pengujian 22.txt
+pengujian 23.txt
+pengujian 24.txt

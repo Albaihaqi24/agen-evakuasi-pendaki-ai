@@ -1,2 +1,4 @@
-streamlit>=1.35,<2.0
-# Aplikasi desktop tetap memakai Tkinter (aktifkan Tcl/Tk pada installer Python Windows).
+# Dependensi Mountain SAR Evacuation AI — Studi Kasus Gunung Arjuno (Jawa Timur)
+# Membutuhkan Python 3.10+ dengan Tkinter (opsi Tcl/Tk pada installer Windows).
+tkintermapview>=1.29
+pandas>=2.0

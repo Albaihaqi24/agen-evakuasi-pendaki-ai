@@ -1,7 +1,9 @@
+/.venv/
+/tmp/
 __pycache__/
 *.py[cod]
-.venv/
-venv/
+/run.pid
+/run.*.log
 .env
-.streamlit/secrets.toml
-hasil_evakuasi*.json
+.env.*
+!.env.example

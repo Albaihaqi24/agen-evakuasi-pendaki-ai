@@ -1,16 +1,29 @@
 {
+  "mountain": "Gunung Arjuno (Jawa Timur)",
   "scenario": "kabut",
-  "start": "S",
-  "goal": "G",
+  "weather": {
+    "hujan_lebat": false,
+    "kabut_tebal": true
+  },
+  "start": "P01",
+  "start_name": "Puncak Arjuno (Ogal-Agil)",
+  "goal": "P08",
+  "goal_name": "Basecamp Tretes",
+  "heuristic": "Haversine (km)",
   "edges": [
     {
-      "u": "S",
-      "v": "A",
-      "distance": 3,
-      "terrain": 1,
+      "id": "J01",
+      "u": "P01",
+      "v": "P04",
+      "u_name": "Puncak Arjuno (Ogal-Agil)",
+      "v_name": "Jalur Pintas Batu Besar",
+      "description": "Jalur pintas punggungan batu besar (medan berbatu berat)",
+      "distance": 6.5,
+      "terrain": 6.2,
       "penalty": 1.0,
-      "cost": 5.0,
+      "cost": 13.7,
       "blocked": false,
+      "manual_closed": false,
       "facts": [
         "PENALTI_KECEPATAN",
         "kabut_tebal"
@@ -20,13 +33,18 @@
       ]
     },
     {
-      "u": "A",
-      "v": "B",
-      "distance": 4,
-      "terrain": 1,
+      "id": "J02",
+      "u": "P04",
+      "v": "P08",
+      "u_name": "Jalur Pintas Batu Besar",
+      "v_name": "Basecamp Tretes",
+      "description": "Turunan langsung Batu Besar ke Basecamp Tretes (medan berat)",
+      "distance": 3.5,
+      "terrain": 5.5,
       "penalty": 1.0,
-      "cost": 6.0,
+      "cost": 10.0,
       "blocked": false,
+      "manual_closed": false,
       "facts": [
         "PENALTI_KECEPATAN",
         "kabut_tebal"
@@ -36,29 +54,18 @@
       ]
     },
     {
-      "u": "B",
-      "v": "G",
-      "distance": 4,
-      "terrain": 0,
-      "penalty": 1.0,
-      "cost": 5.0,
-      "blocked": false,
-      "facts": [
-        "PENALTI_KECEPATAN",
-        "kabut_tebal"
-      ],
-      "trace": [
-        "R5: kabut_tebal AND NOT JALUR_DITUTUP → penalti +1"
-      ]
-    },
-    {
-      "u": "S",
-      "v": "E",
-      "distance": 1.5,
+      "id": "J03",
+      "u": "P01",
+      "v": "P02",
+      "u_name": "Puncak Arjuno (Ogal-Agil)",
+      "v_name": "Lembah Kidang",
+      "description": "Jalur aman Puncak Ogal-Agil menuju Lembah Kidang",
+      "distance": 2.76,
       "terrain": 0.5,
       "penalty": 1.0,
-      "cost": 3.0,
+      "cost": 4.26,
       "blocked": false,
+      "manual_closed": false,
       "facts": [
         "PENALTI_KECEPATAN",
         "kabut_tebal"
@@ -68,13 +75,18 @@
       ]
     },
     {
-      "u": "E",
-      "v": "F",
-      "distance": 1.5,
+      "id": "J04",
+      "u": "P02",
+      "v": "P03",
+      "u_name": "Lembah Kidang",
+      "v_name": "Pos Pondokan",
+      "description": "Jalur sabana aman Lembah Kidang ke Pos Pondokan",
+      "distance": 1.09,
       "terrain": 0.5,
       "penalty": 1.0,
-      "cost": 3.0,
+      "cost": 2.59,
       "blocked": false,
+      "manual_closed": false,
       "facts": [
         "PENALTI_KECEPATAN",
         "kabut_tebal"
@@ -84,13 +96,18 @@
       ]
     },
     {
-      "u": "F",
-      "v": "H",
-      "distance": 1.5,
+      "id": "J05",
+      "u": "P03",
+      "v": "P05",
+      "u_name": "Pos Pondokan",
+      "v_name": "Pos Kop-Kopan",
+      "description": "Jalur reguler Pos Pondokan ke Pos Kop-Kopan",
+      "distance": 3.85,
       "terrain": 0.5,
       "penalty": 1.0,
-      "cost": 3.0,
+      "cost": 5.35,
       "blocked": false,
+      "manual_closed": false,
       "facts": [
         "PENALTI_KECEPATAN",
         "kabut_tebal"
@@ -100,13 +117,18 @@
       ]
     },
     {
-      "u": "H",
-      "v": "G",
-      "distance": 1.5,
-      "terrain": 0.5,
+      "id": "J06",
+      "u": "P05",
+      "v": "P07",
+      "u_name": "Pos Kop-Kopan",
+      "v_name": "Pos Pet Bocor",
+      "description": "Jalur utama Pos Kop-Kopan ke Pos Pet Bocor",
+      "distance": 3.27,
+      "terrain": 0.6,
       "penalty": 1.0,
-      "cost": 3.0,
+      "cost": 4.87,
       "blocked": false,
+      "manual_closed": false,
       "facts": [
         "PENALTI_KECEPATAN",
         "kabut_tebal"
@@ -116,13 +138,39 @@
       ]
     },
     {
-      "u": "S",
-      "v": "C",
-      "distance": 1,
-      "terrain": 0,
+      "id": "J07",
+      "u": "P07",
+      "v": "P08",
+      "u_name": "Pos Pet Bocor",
+      "v_name": "Basecamp Tretes",
+      "description": "Jalur landai Pos Pet Bocor ke Basecamp Tretes",
+      "distance": 0.96,
+      "terrain": 0.3,
       "penalty": 1.0,
-      "cost": 2.0,
+      "cost": 2.26,
       "blocked": false,
+      "manual_closed": false,
+      "facts": [
+        "PENALTI_KECEPATAN",
+        "kabut_tebal"
+      ],
+      "trace": [
+        "R5: kabut_tebal AND NOT JALUR_DITUTUP → penalti +1"
+      ]
+    },
+    {
+      "id": "J08",
+      "u": "P01",
+      "v": "P03",
+      "u_name": "Puncak Arjuno (Ogal-Agil)",
+      "v_name": "Pos Pondokan",
+      "description": "Turunan langsung puncak yang terjal menuju Pos Pondokan",
+      "distance": 2.5,
+      "terrain": 0.4,
+      "penalty": 1.0,
+      "cost": 3.9,
+      "blocked": false,
+      "manual_closed": false,
       "facts": [
         "PENALTI_KECEPATAN",
         "kabut_tebal",
@@ -133,13 +181,18 @@
       ]
     },
     {
-      "u": "C",
-      "v": "D",
-      "distance": 1,
-      "terrain": 0,
+      "id": "J09",
+      "u": "P05",
+      "v": "P06",
+      "u_name": "Pos Kop-Kopan",
+      "v_name": "Jalur Sungai Welirang",
+      "description": "Jalur pintas menyusuri aliran Sungai Welirang",
+      "distance": 1.6,
+      "terrain": 0.2,
       "penalty": 1.0,
-      "cost": 2.0,
+      "cost": 2.8,
       "blocked": false,
+      "manual_closed": false,
       "facts": [
         "PENALTI_KECEPATAN",
         "jalur_sungai",
@@ -150,15 +203,21 @@
       ]
     },
     {
-      "u": "D",
-      "v": "G",
-      "distance": 1,
-      "terrain": 0,
+      "id": "J10",
+      "u": "P06",
+      "v": "P07",
+      "u_name": "Jalur Sungai Welirang",
+      "v_name": "Pos Pet Bocor",
+      "description": "Segmen aliran sungai menuju Pos Pet Bocor",
+      "distance": 1.0,
+      "terrain": 0.1,
       "penalty": 1.0,
-      "cost": 2.0,
+      "cost": 2.1,
       "blocked": false,
+      "manual_closed": false,
       "facts": [
         "PENALTI_KECEPATAN",
+        "jalur_sungai",
         "kabut_tebal"
       ],
       "trace": [
@@ -166,13 +225,40 @@
       ]
     },
     {
-      "u": "C",
-      "v": "F",
-      "distance": 2,
-      "terrain": 1,
-      "penalty": 0,
-      "cost": 3,
+      "id": "J11",
+      "u": "P06",
+      "v": "P08",
+      "u_name": "Jalur Sungai Welirang",
+      "v_name": "Basecamp Tretes",
+      "description": "Alur sungai langsung menuju kawasan Basecamp Tretes",
+      "distance": 2.2,
+      "terrain": 0.3,
+      "penalty": 1.0,
+      "cost": 3.5,
+      "blocked": false,
+      "manual_closed": false,
+      "facts": [
+        "PENALTI_KECEPATAN",
+        "jalur_sungai",
+        "kabut_tebal"
+      ],
+      "trace": [
+        "R5: kabut_tebal AND NOT JALUR_DITUTUP → penalti +1"
+      ]
+    },
+    {
+      "id": "J12",
+      "u": "P03",
+      "v": "P04",
+      "u_name": "Pos Pondokan",
+      "v_name": "Jalur Pintas Batu Besar",
+      "description": "Lintasan punggungan sempit berjurang ke Batu Besar",
+      "distance": 4.4,
+      "terrain": 1.0,
+      "penalty": 0.0,
+      "cost": 5.4,
       "blocked": true,
+      "manual_closed": false,
       "facts": [
         "JALUR_DITUTUP",
         "kabut_tebal",
@@ -183,115 +269,293 @@
         "R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh",
         "R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
       ]
+    },
+    {
+      "id": "J13",
+      "u": "P04",
+      "v": "P05",
+      "u_name": "Jalur Pintas Batu Besar",
+      "v_name": "Pos Kop-Kopan",
+      "description": "Akses tebing penghubung Batu Besar dan Kop-Kopan",
+      "distance": 1.1,
+      "terrain": 0.4,
+      "penalty": 0.0,
+      "cost": 1.5,
+      "blocked": true,
+      "manual_closed": false,
+      "facts": [
+        "JALUR_DITUTUP",
+        "kabut_tebal",
+        "risiko_tersesat_jatuh",
+        "tepi_jurang"
+      ],
+      "trace": [
+        "R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh",
+        "R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+      ]
+    },
+    {
+      "id": "J14",
+      "u": "P04",
+      "v": "P06",
+      "u_name": "Jalur Pintas Batu Besar",
+      "v_name": "Jalur Sungai Welirang",
+      "description": "Turunan tepi jurang dari Batu Besar ke Sungai Welirang",
+      "distance": 0.9,
+      "terrain": 0.5,
+      "penalty": 0.0,
+      "cost": 1.4,
+      "blocked": true,
+      "manual_closed": false,
+      "facts": [
+        "JALUR_DITUTUP",
+        "kabut_tebal",
+        "risiko_tersesat_jatuh",
+        "tepi_jurang"
+      ],
+      "trace": [
+        "R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh",
+        "R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+      ]
+    },
+    {
+      "id": "J15",
+      "u": "P01",
+      "v": "P09",
+      "u_name": "Puncak Arjuno (Ogal-Agil)",
+      "v_name": "Pos 4 Lali Jiwo",
+      "description": "Turunan curam langsung dari puncak ke Hutan Lali Jiwo",
+      "distance": 3.2,
+      "terrain": 1.0,
+      "penalty": 1.0,
+      "cost": 5.2,
+      "blocked": false,
+      "manual_closed": false,
+      "facts": [
+        "PENALTI_KECEPATAN",
+        "kabut_tebal",
+        "medan_curam"
+      ],
+      "trace": [
+        "R5: kabut_tebal AND NOT JALUR_DITUTUP → penalti +1"
+      ]
+    },
+    {
+      "id": "J16",
+      "u": "P02",
+      "v": "P09",
+      "u_name": "Lembah Kidang",
+      "v_name": "Pos 4 Lali Jiwo",
+      "description": "Jalur hutan aman Lembah Kidang menuju Pos 4 Lali Jiwo",
+      "distance": 3.1,
+      "terrain": 0.9,
+      "penalty": 1.0,
+      "cost": 5.0,
+      "blocked": false,
+      "manual_closed": false,
+      "facts": [
+        "PENALTI_KECEPATAN",
+        "kabut_tebal"
+      ],
+      "trace": [
+        "R5: kabut_tebal AND NOT JALUR_DITUTUP → penalti +1"
+      ]
+    },
+    {
+      "id": "J17",
+      "u": "P03",
+      "v": "P09",
+      "u_name": "Pos Pondokan",
+      "v_name": "Pos 4 Lali Jiwo",
+      "description": "Jalur punggungan sempit Pondokan ke Pos 4 Lali Jiwo",
+      "distance": 1.9,
+      "terrain": 0.4,
+      "penalty": 0.0,
+      "cost": 2.3,
+      "blocked": true,
+      "manual_closed": false,
+      "facts": [
+        "JALUR_DITUTUP",
+        "kabut_tebal",
+        "risiko_tersesat_jatuh",
+        "tepi_jurang"
+      ],
+      "trace": [
+        "R3: kabut_tebal AND tepi_jurang → risiko_tersesat_jatuh",
+        "R4: risiko_tersesat_jatuh → JALUR_DITUTUP"
+      ]
+    },
+    {
+      "id": "J18",
+      "u": "P09",
+      "v": "P10",
+      "u_name": "Pos 4 Lali Jiwo",
+      "v_name": "Pos 3 Mahapena",
+      "description": "Jalur hutan Pos 4 Lali Jiwo menuju Pos 3 Mahapena",
+      "distance": 4.3,
+      "terrain": 0.8,
+      "penalty": 1.0,
+      "cost": 6.1,
+      "blocked": false,
+      "manual_closed": false,
+      "facts": [
+        "PENALTI_KECEPATAN",
+        "kabut_tebal"
+      ],
+      "trace": [
+        "R5: kabut_tebal AND NOT JALUR_DITUTUP → penalti +1"
+      ]
+    },
+    {
+      "id": "J19",
+      "u": "P10",
+      "v": "P11",
+      "u_name": "Pos 3 Mahapena",
+      "v_name": "Basecamp Purwosari",
+      "description": "Jalur reguler Pos 3 Mahapena menuju Basecamp Purwosari",
+      "distance": 5.5,
+      "terrain": 1.0,
+      "penalty": 1.0,
+      "cost": 7.5,
+      "blocked": false,
+      "manual_closed": false,
+      "facts": [
+        "PENALTI_KECEPATAN",
+        "kabut_tebal"
+      ],
+      "trace": [
+        "R5: kabut_tebal AND NOT JALUR_DITUTUP → penalti +1"
+      ]
+    },
+    {
+      "id": "J20",
+      "u": "P05",
+      "v": "P10",
+      "u_name": "Pos Kop-Kopan",
+      "v_name": "Pos 3 Mahapena",
+      "description": "Jalur lintas lereng penghubung Kop-Kopan dan Mahapena",
+      "distance": 6.7,
+      "terrain": 2.5,
+      "penalty": 1.0,
+      "cost": 10.2,
+      "blocked": false,
+      "manual_closed": false,
+      "facts": [
+        "PENALTI_KECEPATAN",
+        "kabut_tebal"
+      ],
+      "trace": [
+        "R5: kabut_tebal AND NOT JALUR_DITUTUP → penalti +1"
+      ]
     }
   ],
   "astar": {
     "found": true,
     "path": [
-      "S",
-      "C",
-      "D",
-      "G"
+      "P01",
+      "P03",
+      "P05",
+      "P06",
+      "P08"
     ],
-    "cost": 6.0,
-    "steps": 3,
-    "expanded": 6,
+    "cost": 15.55,
+    "steps": 4,
+    "expanded": 8,
     "trace": [
       {
-        "node": "S",
-        "g": 0,
-        "h": 0.56,
-        "f": 0.56
+        "node": "P01",
+        "g": 0.0,
+        "h": 8.7426,
+        "f": 8.7426
       },
       {
-        "node": "C",
-        "g": 2.0,
-        "h": 0.395,
-        "f": 2.395
+        "node": "P03",
+        "g": 3.9,
+        "h": 6.5207,
+        "f": 10.4207
       },
       {
-        "node": "E",
-        "g": 3.0,
-        "h": 0.49739320461783554,
-        "f": 3.4973932046178353
+        "node": "P09",
+        "g": 5.2,
+        "h": 5.7785,
+        "f": 10.9785
       },
       {
-        "node": "D",
-        "g": 4.0,
-        "h": 0.23706539182259398,
-        "f": 4.237065391822594
+        "node": "P02",
+        "g": 4.26,
+        "h": 7.0753,
+        "f": 11.3353
       },
       {
-        "node": "A",
-        "g": 5.0,
-        "h": 0.47762432936356997,
-        "f": 5.47762432936357
+        "node": "P05",
+        "g": 9.25,
+        "h": 3.1916,
+        "f": 12.4416
       },
       {
-        "node": "G",
-        "g": 6.0,
+        "node": "P06",
+        "g": 12.05,
+        "h": 1.63,
+        "f": 13.68
+      },
+      {
+        "node": "P07",
+        "g": 14.12,
+        "h": 0.7505,
+        "f": 14.8705
+      },
+      {
+        "node": "P08",
+        "g": 15.55,
         "h": 0.0,
-        "f": 6.0
+        "f": 15.55
       }
     ]
   },
   "bfs": {
     "found": true,
     "path": [
-      "S",
-      "A",
-      "B",
-      "G"
+      "P01",
+      "P04",
+      "P08"
     ],
-    "cost": 16.0,
-    "steps": 3,
-    "expanded": 8,
+    "cost": 23.7,
+    "steps": 2,
+    "expanded": 6,
     "trace": [
       {
-        "node": "S",
-        "g": 0,
+        "node": "P01",
+        "g": 0.0,
         "h": null,
         "f": null
       },
       {
-        "node": "A",
-        "g": 5.0,
+        "node": "P04",
+        "g": 13.7,
         "h": null,
         "f": null
       },
       {
-        "node": "E",
-        "g": 3.0,
+        "node": "P02",
+        "g": 4.26,
         "h": null,
         "f": null
       },
       {
-        "node": "C",
-        "g": 2.0,
+        "node": "P03",
+        "g": 3.9,
         "h": null,
         "f": null
       },
       {
-        "node": "B",
-        "g": 11.0,
+        "node": "P09",
+        "g": 5.2,
         "h": null,
         "f": null
       },
       {
-        "node": "F",
-        "g": 6.0,
-        "h": null,
-        "f": null
-      },
-      {
-        "node": "D",
-        "g": 4.0,
-        "h": null,
-        "f": null
-      },
-      {
-        "node": "G",
-        "g": 16.0,
+        "node": "P08",
+        "g": 23.7,
         "h": null,
         "f": null
       }

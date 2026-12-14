@@ -1,0 +1,110 @@
+EVALUASI ALGORITMA MOUNTAIN SAR EVACUATION AI
+Waktu: 2026-12-11T21:07:53.901398+07:00
+Lingkungan: Python 3.14.7; Windows-11-10.0.26300-SP0
+
+1. METODE DAN ACUAN CATATAN KULIAH
+Halaman 3-5: mean, median, modus, standar deviasi, pengulangan input tetap.
+Halaman 5-7 dan 13: recognition rate (RR) serta waktu untuk proyek rute.
+Halaman 9 dan 13: similarity digunakan sesuai jenis proyek; tidak wajib untuk rute.
+Objektif A*: minimum bobot evakuasi = jarak + beban medan + penalti kabut.
+Objektif BFS: minimum jumlah segmen. Haversine adalah heuristic A*.
+Acuan biaya: Dijkstra; acuan langkah: Dijkstra pada graf berbobot satu.
+
+2. EVALUASI INTERNAL: INPUT TETAP
+Cuaca=ekstrem; awal=P01; tujuan=P08; manual=tidak ada.
+Pengulangan tercatat: 20 per algoritma.
+Pemanasan: 5 kali per algoritma, dikecualikan dari sampel statistik.
+Graf yang sama dipakai ulang; urutan A*/BFS bergantian setiap percobaan.
+Timer perf_counter_ns hanya meliputi pemanggilan fungsi pencarian.
+Termasuk: heuristic, antrean, penelusuran, rekonstruksi rute dan trace fungsi.
+Di luar timer: impor, dataset, graf/Forward Chaining, Dijkstra, validasi, GUI dan file.
+Resolusi timer: 1e-07 detik.
+
+Ke | A* (ms) | BFS (ms) | Biaya A* | Biaya BFS | Valid A*/BFS
+01 | 0.034200 | 0.006300 | 19.33 | 23.7 | True/True
+02 | 0.039900 | 0.005600 | 19.33 | 23.7 | True/True
+03 | 0.036400 | 0.005800 | 19.33 | 23.7 | True/True
+04 | 0.033700 | 0.004900 | 19.33 | 23.7 | True/True
+05 | 0.033100 | 0.005300 | 19.33 | 23.7 | True/True
+06 | 0.032900 | 0.004800 | 19.33 | 23.7 | True/True
+07 | 0.033000 | 0.005500 | 19.33 | 23.7 | True/True
+08 | 0.033000 | 0.004600 | 19.33 | 23.7 | True/True
+09 | 0.033600 | 0.005200 | 19.33 | 23.7 | True/True
+10 | 0.036700 | 0.004900 | 19.33 | 23.7 | True/True
+11 | 0.039600 | 0.005800 | 19.33 | 23.7 | True/True
+12 | 0.036500 | 0.004900 | 19.33 | 23.7 | True/True
+13 | 0.033200 | 0.005500 | 19.33 | 23.7 | True/True
+14 | 0.033200 | 0.004400 | 19.33 | 23.7 | True/True
+15 | 0.033100 | 0.005000 | 19.33 | 23.7 | True/True
+16 | 0.032400 | 0.004600 | 19.33 | 23.7 | True/True
+17 | 0.033200 | 0.004800 | 19.33 | 23.7 | True/True
+18 | 0.032600 | 0.004600 | 19.33 | 23.7 | True/True
+19 | 0.036800 | 0.005100 | 19.33 | 23.7 | True/True
+20 | 0.032800 | 0.004500 | 19.33 | 23.7 | True/True
+
+3. STATISTIK WAKTU (ms)
+ASTAR: n=20; mean=0.034495; median=0.033200; modus=0.033
+  SD sampel=0.002310; min=0.032400; max=0.039900; SD/mean=6.70%
+  Modus: pembulatan 0,001 ms; frekuensi tertinggi=10.
+  Selisih mean-median=0.001295 ms.
+BFS: n=20; mean=0.005105; median=0.004950; modus=0.005
+  SD sampel=0.000510; min=0.004400; max=0.006300; SD/mean=10.00%
+  Modus: pembulatan 0,001 ms; frekuensi tertinggi=14.
+  Selisih mean-median=0.000155 ms.
+Mean/median/SD dihitung dari durasi asli; SD menggunakan pembagi n-1.
+Modus dapat lebih dari satu; pembulatan modus tidak memengaruhi statistik lainnya.
+
+4. KEBENARAN: 20 VARIASI KASUS (4 CUACA x 5 KASUS)
+Ke | Cuaca | Kasus | Awal->Tujuan | Biaya A*/BFS | Sesuai A*/BFS
+01 | cerah | Puncak ke Tretes | P01->P08 | 11.41/21.7 | True/True
+02 | cerah | Puncak ke Purwosari | P01->P11 | 15.8/15.8 | True/True
+03 | cerah | Rute balik dengan penutupan manual | P08->P01 | 11.41/21.7 | True/True
+04 | cerah | Pos awal terisolasi | P01->P08 | None/None | True/True
+05 | cerah | Pos awal sama dengan tujuan | P03->P03 | 0.0/0.0 | True/True
+06 | hujan | Puncak ke Tretes | P01->P08 | 14.33/21.7 | True/True
+07 | hujan | Puncak ke Purwosari | P01->P11 | 18.75/29.9 | True/True
+08 | hujan | Rute balik dengan penutupan manual | P08->P01 | 19.25/21.7 | True/True
+09 | hujan | Pos awal terisolasi | P01->P08 | None/None | True/True
+10 | hujan | Pos awal sama dengan tujuan | P03->P03 | 0.0/0.0 | True/True
+11 | kabut | Puncak ke Tretes | P01->P08 | 15.55/23.7 | True/True
+12 | kabut | Puncak ke Purwosari | P01->P11 | 18.8/18.8 | True/True
+13 | kabut | Rute balik dengan penutupan manual | P08->P01 | 15.55/23.7 | True/True
+14 | kabut | Pos awal terisolasi | P01->P08 | None/None | True/True
+15 | kabut | Pos awal sama dengan tujuan | P03->P03 | 0.0/0.0 | True/True
+16 | ekstrem | Puncak ke Tretes | P01->P08 | 19.33/23.7 | True/True
+17 | ekstrem | Puncak ke Purwosari | P01->P11 | 22.86/22.86 | True/True
+18 | ekstrem | Rute balik dengan penutupan manual | P08->P01 | 23.7/23.7 | True/True
+19 | ekstrem | Pos awal terisolasi | P01->P08 | None/None | True/True
+20 | ekstrem | Pos awal sama dengan tujuan | P03->P03 | 0.0/0.0 | True/True
+
+RR sistem = 20/20 x 100% = 100.00%.
+Sesuai=20; gagal=0.
+A* sesuai acuan biaya/status: 20/20.
+BFS sesuai acuan langkah/status: 20/20.
+Optimalitas biaya A* pada kasus terjangkau: 16/16.
+Kasus tidak terjangkau: 4; jawaban benar adalah tidak ada rute.
+Kasus awal=tujuan masuk kasus terjangkau dengan biaya dan langkah nol.
+Biaya None berarti tidak ada rute; semua rincian acuan dan pemeriksaan ada di JSON.
+
+5. PEMBAHASAN DAN BATAS KESIMPULAN
+RR mengukur kesesuaian hasil terhadap acuan pada graf dan kasus yang diuji.
+BFS dinilai berdasarkan jumlah segmen; biaya BFS dapat lebih besar dari biaya A*.
+Penghematan biaya A* terhadap BFS merupakan perbandingan biaya evakuasi.
+Haversine dan persentase penghematan tersebut tidak dilaporkan sebagai similarity score.
+ASTAR: simpangan waktu 6.70% dari mean; rentang 0.032400-0.039900 ms.
+  Waktu maksimum terjadi pada percobaan 2; semua sampel tetap masuk perhitungan.
+BFS: simpangan waktu 10.00% dari mean; rentang 0.004400-0.006300 ms.
+  Waktu maksimum terjadi pada percobaan 1; semua sampel tetap masuk perhitungan.
+Variasi relatif lebih kecil menunjukkan konsistensi lebih tinggi pada pengukuran ini.
+Catatan kuliah tidak menetapkan ambang numerik stabil; tidak digunakan label lulus dari SD.
+Durasi sangat singkat dipengaruhi penjadwalan OS, cache, dan beban komputer.
+Kesimpulan hanya untuk sesi, perangkat, dataset, dan konfigurasi ini.
+Hasil simulasi ini tidak memvalidasi kondisi lapangan, tampilan peta atau interaksi GUI.
+
+6. BAHAN PRESENTASI
+Jelaskan tujuan: minimum bobot evakuasi; terangkan Forward Chaining, A*, dan BFS.
+Tunjukkan 20 variasi kasus dan RR, termasuk penanganan tidak ada rute.
+Tunjukkan 20 pengulangan input tetap, 3M, SD dan perbandingan SD dengan mean.
+Gunakan hasil terukur di atas; bahas variasi dan batas kesimpulannya.
+
+Seluruh pemeriksaan kebenaran sesuai: True
